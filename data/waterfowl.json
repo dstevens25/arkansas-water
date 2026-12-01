@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-11-30T16:33:05.811Z",
+  "fetched": "2026-12-01T23:26:32.880Z",
   "source": "https://www.agfc.com/hunting/waterfowl/",
   "units": [
     {
@@ -204,7 +204,8 @@
       "unit": "Knobel 1",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "No rainfall",
+      "statusText": "20% flooded.",
+      "percent": 20,
       "waterSource": "Rainfall",
       "plannedOperation": "10/01/2026",
       "wmaDisplay": "Dave Donaldson Black River WMA"
@@ -215,7 +216,8 @@
       "unit": "Knobel 2",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "No rainfall",
+      "statusText": "20% flooded.",
+      "percent": 20,
       "waterSource": "Rainfall",
       "plannedOperation": "10/01/2026",
       "wmaDisplay": "Dave Donaldson Black River WMA"
@@ -226,7 +228,8 @@
       "unit": "Knobel 3",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "No rainfall",
+      "statusText": "20% flooded.",
+      "percent": 20,
       "waterSource": "Rainfall",
       "plannedOperation": "10/01/2026",
       "wmaDisplay": "Dave Donaldson Black River WMA"
@@ -658,8 +661,8 @@
       "unit": "6",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "70% flooded and actively pumping",
-      "percent": 70,
+      "statusText": "80% flooded and actively pumping",
+      "percent": 80,
       "waterSource": "Surface Water",
       "plannedOperation": "10/05/2026",
       "wmaDisplay": "Frog Bayou WMA"
@@ -944,8 +947,8 @@
       "unit": "Blacklands East",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "60% flooded",
-      "percent": 60,
+      "statusText": "80% flooded",
+      "percent": 80,
       "waterSource": "Surface Water",
       "plannedOperation": "10/19/2026",
       "wmaDisplay": "Petit Jean River WMA"
@@ -968,8 +971,8 @@
       "unit": "Pullen Pond",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "0% flooded",
-      "percent": 0,
+      "statusText": "5% flooded",
+      "percent": 5,
       "waterSource": "Rainfall",
       "plannedOperation": "10/19/2026",
       "wmaDisplay": "Petit Jean River WMA"
@@ -1016,7 +1019,8 @@
       "unit": "2",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "Actively pumping with small well",
+      "statusText": "10% flooded and Actively pumping with small well",
+      "percent": 10,
       "waterSource": "Rainfall",
       "plannedOperation": "10/05/2026",
       "comments": "Attempting to pump this unit",
@@ -1140,8 +1144,8 @@
       "unit": "A",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "40% flooded. Actively pumping. (holes A1, A4, A6, A7 are ready to hunt)",
-      "percent": 40,
+      "statusText": "70% flooded. Actively pumping. (holes A1, A4, A6, A7 are ready to hunt)",
+      "percent": 70,
       "waterSource": "Surface Water",
       "plannedOperation": "10/19/2026",
       "wmaDisplay": "Steve N. Wilson Raft Creek Bottoms WMA"
@@ -1152,8 +1156,8 @@
       "unit": "B",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "30% flooded. Actively pumping. (holes B9, B12, B16, B18, B22, B24, B26 are ready to hunt) Pumping initiated 10/12/26",
-      "percent": 30,
+      "statusText": "50% flooded. Actively pumping. (holes B9, B12, B16, B18, B22, B24, B26 are ready to hunt) Pumping initiated 10/12/26",
+      "percent": 50,
       "waterSource": "Surface Water",
       "plannedOperation": "10/19/2026",
       "wmaDisplay": "Steve N. Wilson Raft Creek Bottoms WMA"
@@ -1232,7 +1236,7 @@
       "unit": "Mobility-Impaired Unit",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "90% flooded. Actively pumping. (Ready to hunt)",
+      "statusText": "90% flooded. (Ready to hunt)",
       "percent": 90,
       "waterSource": "Groundwater",
       "plannedOperation": "10/26/2026",
@@ -1245,7 +1249,8 @@
       "unit": "Magellan",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "Gearhead is currently inoperable, service tech called on 11/16 diagnosed a bent shaft and will get this repaired",
+      "statusText": "0% flooded. Gearhead is repaired and pumping is initiated on 12/1/26",
+      "percent": 0,
       "waterSource": "Surface Water",
       "plannedOperation": "10/26/2026",
       "wmaDisplay": "Steve N. Wilson Raft Creek Bottoms WMA"
@@ -2038,7 +2043,7 @@
       "wmaKey": "bayou meto",
       "unit": "Harold Ives ‐ Temple Island GTR",
       "type": "gtr",
-      "statusText": "No Surface Water to Pump",
+      "statusText": "No surface water to pump.",
       "plannedOperation": "Week of Nov. 9th",
       "gaugeLink": "Gauge Link",
       "wmaDisplay": "George H. Dunklin Jr. Bayou Meto WMA"
@@ -2083,6 +2088,7 @@
       "statusText": "The water control structures are closed and the unit is 0% flooded.",
       "percent": 0,
       "plannedOperation": "Week of Nov. 9th",
+      "gaugeLink": "Gauge Link",
       "wmaDisplay": "Bell Slough WMA"
     },
     {
@@ -2090,7 +2096,7 @@
       "wmaKey": "big lake",
       "unit": "Above Highline GTR",
       "type": "gtr",
-      "statusText": "0% flooded. The gates are in place and the inlet pipes are open",
+      "statusText": "0% flooded. The gates are in place and the inlet pipes are open.",
       "percent": 0,
       "plannedOperation": "Week of Nov. 9th",
       "gaugeLink": "Gauge Link",
@@ -2101,7 +2107,7 @@
       "wmaKey": "big lake",
       "unit": "Below Highline GTR",
       "type": "gtr",
-      "statusText": "10% flooded. The gates are in place and the inlet pipes are open",
+      "statusText": "10% flooded. The gates are in place and the inlet pipes are open.",
       "percent": 10,
       "plannedOperation": "Week of Nov. 9th",
       "gaugeLink": "Gauge Link",
@@ -2112,7 +2118,7 @@
       "wmaKey": "cut‐off creek",
       "unit": "Cut‐Off Creek GTR",
       "type": "gtr",
-      "statusText": "0% flooded. Water Control Structure Open",
+      "statusText": "0% flooded. Water control structure open.",
       "percent": 0,
       "plannedOperation": "Dec. 1 (established date since 2017 on three southernmost WMAs due to later dormancy)",
       "wmaDisplay": "Cut‐Off Creek WMA"
@@ -2122,8 +2128,18 @@
       "wmaKey": "cypress bayou",
       "unit": "Cypress Bayou GTR",
       "type": "gtr",
-      "statusText": "0% flooded. Water control stucture closed",
+      "statusText": "0% flooded. Water control stucture closed.",
       "percent": 0,
+      "plannedOperation": "Week of Nov. 9th",
+      "wmaDisplay": "Cypress Bayou WMA"
+    },
+    {
+      "wma": "Cypress Bayou WMA",
+      "wmaKey": "cypress bayou",
+      "unit": "Brookings GTR",
+      "type": "gtr",
+      "statusText": "30% Flooded. Water control strucutures closed.",
+      "percent": 30,
       "plannedOperation": "Week of Nov. 9th",
       "wmaDisplay": "Cypress Bayou WMA"
     },
@@ -2132,8 +2148,8 @@
       "wmaKey": "black river",
       "unit": "Lower Island GTR",
       "type": "gtr",
-      "statusText": "50% Flooded. Water control structures closed.",
-      "percent": 50,
+      "statusText": "100% flooded. Water control structures closed.",
+      "percent": 100,
       "plannedOperation": "Week of Nov. 9th",
       "gaugeLink": "Gauge Link",
       "wmaDisplay": "Dave Donaldson Black River WMA"
@@ -2143,8 +2159,8 @@
       "wmaKey": "black river",
       "unit": "Lower Reyno GTR",
       "type": "gtr",
-      "statusText": "30% Flooded. Water control structures closed.",
-      "percent": 30,
+      "statusText": "100% Flooded. Water control structures closed.",
+      "percent": 100,
       "plannedOperation": "Week of Nov. 9th",
       "gaugeLink": "Gauge Link",
       "wmaDisplay": "Dave Donaldson Black River WMA"
@@ -2165,8 +2181,8 @@
       "wmaKey": "black river",
       "unit": "Upper Island GTR",
       "type": "gtr",
-      "statusText": "95% Flooded. Water control structures closed.",
-      "percent": 95,
+      "statusText": "100% Flooded. Water control structures closed.",
+      "percent": 100,
       "plannedOperation": "Week of Nov. 9th",
       "gaugeLink": "Gauge Link",
       "wmaDisplay": "Dave Donaldson Black River WMA"
@@ -2176,8 +2192,8 @@
       "wmaKey": "black river",
       "unit": "Upper Reyno GTR",
       "type": "gtr",
-      "statusText": "40% Flooded. Water control structures closed.",
-      "percent": 40,
+      "statusText": "100% Flooded. Water control structures closed.",
+      "percent": 100,
       "plannedOperation": "Week of Nov. 9th",
       "gaugeLink": "Gauge Link",
       "wmaDisplay": "Dave Donaldson Black River WMA"
@@ -2187,8 +2203,8 @@
       "wmaKey": "black river",
       "unit": "Winchester GTR",
       "type": "gtr",
-      "statusText": "0% Flooded. Water control structures closed.",
-      "percent": 0,
+      "statusText": "20% Flooded. Water control structures closed.",
+      "percent": 20,
       "plannedOperation": "Week of Nov. 9th",
       "gaugeLink": "Gauge Link",
       "wmaDisplay": "Dave Donaldson Black River WMA"
@@ -2218,7 +2234,7 @@
       "wmaKey": "bayou deview",
       "unit": "South Oliver GTR",
       "type": "gtr",
-      "statusText": "Boards will be added Dec. 1. The WMA is rainfall dependent and 0% flooded",
+      "statusText": "0% flooded.  Boards were added Dec. 1. The WMA is rainfall dependent.",
       "percent": 0,
       "plannedOperation": "Dec. 1",
       "gaugeLink": "Gauge Link",
@@ -2229,7 +2245,7 @@
       "wmaKey": "bayou deview",
       "unit": "Thompson Tract GTR",
       "type": "gtr",
-      "statusText": "Boards will be added Dec. 1. The WMA is rainfall dependent and 0% flooded",
+      "statusText": "0% flooded.  Boards were added Dec. 1. The WMA is rainfall dependent.",
       "percent": 0,
       "plannedOperation": "Dec. 1",
       "gaugeLink": "Gauge Link",
@@ -2397,13 +2413,6 @@
       "maxPercent": 100
     },
     {
-      "wma": "Prairie Bayou WMA",
-      "wmaKey": "prairie bayou",
-      "units": 1,
-      "avgPercent": 100,
-      "maxPercent": 100
-    },
-    {
       "wma": "Ozark Lake WMA",
       "wmaKey": "ozark lake",
       "units": 3,
@@ -2425,16 +2434,16 @@
       "maxPercent": 95
     },
     {
-      "wma": "Steve N. Wilson Raft Creek Bottoms WMA",
-      "wmaKey": "raft creek",
-      "units": 6,
-      "avgPercent": 71,
+      "wma": "Dave Donaldson Black River WMA",
+      "wmaKey": "black river",
+      "units": 15,
+      "avgPercent": 72,
       "maxPercent": 100
     },
     {
-      "wma": "Dave Donaldson Black River WMA",
-      "wmaKey": "black river",
-      "units": 12,
+      "wma": "Steve N. Wilson Raft Creek Bottoms WMA",
+      "wmaKey": "raft creek",
+      "units": 7,
       "avgPercent": 68,
       "maxPercent": 100
     },
@@ -2451,6 +2460,13 @@
       "units": 7,
       "avgPercent": 59,
       "maxPercent": 95
+    },
+    {
+      "wma": "Prairie Bayou WMA",
+      "wmaKey": "prairie bayou",
+      "units": 2,
+      "avgPercent": 55,
+      "maxPercent": 100
     },
     {
       "wma": "Sheffield Nelson Dagmar WMA",
@@ -2484,7 +2500,7 @@
       "wma": "Petit Jean River WMA",
       "wmaKey": "petit jean",
       "units": 8,
-      "avgPercent": 34,
+      "avgPercent": 37,
       "maxPercent": 100
     },
     {
@@ -2497,8 +2513,8 @@
     {
       "wma": "Cypress Bayou WMA",
       "wmaKey": "cypress bayou",
-      "units": 11,
-      "avgPercent": 5,
+      "units": 12,
+      "avgPercent": 7,
       "maxPercent": 50
     },
     {
