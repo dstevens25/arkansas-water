@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-03T04:34:53.466Z",
+  "fetched": "2026-12-03T20:56:46.424Z",
   "source": "https://www.agfc.com/hunting/waterfowl/",
   "units": [
     {
@@ -529,8 +529,8 @@
       "unit": "2",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "60% flooded",
-      "percent": 60,
+      "statusText": "80% flooded and actively pumping",
+      "percent": 80,
       "waterSource": "Surface water",
       "plannedOperation": "10/05/2026",
       "wmaDisplay": "Freddie Black Choctaw Island WMA"
@@ -541,8 +541,8 @@
       "unit": "3",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "60% flooded",
-      "percent": 60,
+      "statusText": "65% flooded",
+      "percent": 65,
       "waterSource": "Surface water",
       "plannedOperation": "10/05/2026",
       "wmaDisplay": "Freddie Black Choctaw Island WMA"
@@ -553,7 +553,7 @@
       "unit": "4",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "90% flooded and actively pumping",
+      "statusText": "90% flooded",
       "percent": 90,
       "waterSource": "Surface water",
       "plannedOperation": "10/05/2026",
@@ -829,7 +829,7 @@
       "unit": "1",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "0% flooded",
+      "statusText": "0% flooded, it's raining though!!",
       "percent": 0,
       "waterSource": "Rainfall",
       "plannedOperation": "10/05/2026",
@@ -1056,8 +1056,8 @@
       "unit": "Conway George Unit A",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "95% flooded",
-      "percent": 95,
+      "statusText": "100% flooded",
+      "percent": 100,
       "waterSource": "Groundwater",
       "plannedOperation": "10/05/2026",
       "comments": "Install Boards 10/5/26 to attempt to catch rainwater if none available pump starting 11/9/26",
@@ -1081,8 +1081,8 @@
       "unit": "Conway George Unit C",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "95% flooded",
-      "percent": 95,
+      "statusText": "100% flooded",
+      "percent": 100,
       "waterSource": "Groundwater",
       "plannedOperation": "10/05/2026",
       "comments": "Install Boards 10/5/26 to attempt to catch rainwater if none available pump starting 11/16/26",
@@ -1094,8 +1094,8 @@
       "unit": "Dark Corner 1",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "90% flooded",
-      "percent": 90,
+      "statusText": "95% flooded",
+      "percent": 95,
       "waterSource": "Groundwater",
       "plannedOperation": "10/05/2026",
       "comments": "Install Boards 10/5/26 to attempt to catch rainwater if none available pump starting 11/9/26",
@@ -1817,7 +1817,7 @@
       "type": "moist-soil",
       "section": "Moist-soil Units / Waterfowl Rest Areas (Closed to Hunting)",
       "huntingOpen": false,
-      "statusText": "River level too low to pump as of 11/18/26",
+      "statusText": "River level too low to pump as of 12/3/26",
       "waterSource": "Surface Water",
       "plannedOperation": "10/14/2026",
       "comments": "Relift can only be operated when Cache River at Cotton Plant is above 7.5'",
@@ -1830,7 +1830,7 @@
       "type": "moist-soil",
       "section": "Moist-soil Units / Waterfowl Rest Areas (Closed to Hunting)",
       "huntingOpen": false,
-      "statusText": "River level too low to pump as of 11/18/26",
+      "statusText": "River level too low to pump as of 12/3/26",
       "waterSource": "Surface Water",
       "plannedOperation": "10/14/2026",
       "comments": "Relift can only be operated when Cache River at Cotton Plant is above 7.5'",
@@ -1843,7 +1843,7 @@
       "type": "moist-soil",
       "section": "Moist-soil Units / Waterfowl Rest Areas (Closed to Hunting)",
       "huntingOpen": false,
-      "statusText": "River level too low to pump as of 11/18/26",
+      "statusText": "River level too low to pump as of 12/3/26",
       "waterSource": "Surface Water",
       "plannedOperation": "10/14/2026",
       "comments": "Relift can only be operated when Cache River at Cotton Plant is above 7.5'",
@@ -1856,7 +1856,7 @@
       "type": "moist-soil",
       "section": "Moist-soil Units / Waterfowl Rest Areas (Closed to Hunting)",
       "huntingOpen": false,
-      "statusText": "River level too low to pump as of 11/18/26",
+      "statusText": "River level too low to pump as of 12/3/26",
       "waterSource": "Surface Water",
       "plannedOperation": "10/14/2026",
       "comments": "Relift can only be operated when Cache River at Cotton Plant is above 7.5'",
@@ -1996,7 +1996,7 @@
       "huntingOpen": false,
       "statusText": "10%",
       "percent": 10,
-      "waterSource": "Surface Water",
+      "waterSource": "Rainfall",
       "plannedOperation": "TBD",
       "wmaDisplay": "Sulphur River WMA"
     },
@@ -2023,7 +2023,7 @@
       "wmaKey": "bayou meto",
       "unit": "Buckingham Flats GTR",
       "type": "gtr",
-      "statusText": "Actively pumping",
+      "statusText": "Actively pumping about 25 ac of huntable water",
       "plannedOperation": "Week of Nov. 9th",
       "gaugeLink": "Gauge Link",
       "wmaDisplay": "George H. Dunklin Jr. Bayou Meto WMA"
@@ -2033,7 +2033,8 @@
       "wmaKey": "bayou meto",
       "unit": "Government Cypress GTR",
       "type": "gtr",
-      "statusText": "",
+      "statusText": "The water control structures are closed and the unit is 0% flooded.",
+      "percent": 0,
       "plannedOperation": "Week of Nov. 9th, based on Lower Vallier water level",
       "gaugeLink": "Gauge Link",
       "wmaDisplay": "George H. Dunklin Jr. Bayou Meto WMA"
@@ -2043,7 +2044,8 @@
       "wmaKey": "bayou meto",
       "unit": "Harold Ives ‐ Temple Island GTR",
       "type": "gtr",
-      "statusText": "No surface water to pump.",
+      "statusText": "No surface water to pump. 0% flooded",
+      "percent": 0,
       "plannedOperation": "Week of Nov. 9th",
       "gaugeLink": "Gauge Link",
       "wmaDisplay": "George H. Dunklin Jr. Bayou Meto WMA"
@@ -2064,7 +2066,8 @@
       "wmaKey": "bayou meto",
       "unit": "Upper Vallier GTR",
       "type": "gtr",
-      "statusText": "",
+      "statusText": "0% flooded",
+      "percent": 0,
       "plannedOperation": "Week of Nov. 9th, based on Lower Vallier water level",
       "gaugeLink": "Gauge Link",
       "wmaDisplay": "George H. Dunklin Jr. Bayou Meto WMA"
@@ -2088,7 +2091,6 @@
       "statusText": "The water control structures are closed and the unit is 0% flooded.",
       "percent": 0,
       "plannedOperation": "Week of Nov. 9th",
-      "gaugeLink": "Gauge Link",
       "wmaDisplay": "Bell Slough WMA"
     },
     {
@@ -2214,7 +2216,7 @@
       "wmaKey": "dr. lester sitzes, iii bois d' arc",
       "unit": "Bois d'Arc Lower GTR",
       "type": "gtr",
-      "statusText": "0% flooded",
+      "statusText": "0% flooded.  water control structures are closed",
       "percent": 0,
       "plannedOperation": "Dec. 1 (established date since 2017 on three southernmost WMAs due to later dormancy)",
       "wmaDisplay": "Dr. Lester Sitzes, III Bois D' Arc WMA"
@@ -2224,7 +2226,7 @@
       "wmaKey": "dr. lester sitzes, iii bois d' arc",
       "unit": "Bois d'Arc Upper GTR",
       "type": "gtr",
-      "statusText": "0% flooded",
+      "statusText": "0% flooded.  water control structures are closed",
       "percent": 0,
       "plannedOperation": "Dec. 1 (established date since 2017 on three southernmost WMAs due to later dormancy)",
       "wmaDisplay": "Dr. Lester Sitzes, III Bois D' Arc WMA"
@@ -2427,18 +2429,18 @@
       "maxPercent": 90
     },
     {
-      "wma": "George H. Dunklin Jr. Bayou Meto WMA",
-      "wmaKey": "bayou meto",
-      "units": 18,
-      "avgPercent": 83,
-      "maxPercent": 95
-    },
-    {
       "wma": "Dave Donaldson Black River WMA",
       "wmaKey": "black river",
       "units": 15,
       "avgPercent": 72,
       "maxPercent": 100
+    },
+    {
+      "wma": "George H. Dunklin Jr. Bayou Meto WMA",
+      "wmaKey": "bayou meto",
+      "units": 21,
+      "avgPercent": 71,
+      "maxPercent": 95
     },
     {
       "wma": "Steve N. Wilson Raft Creek Bottoms WMA",
@@ -2448,18 +2450,18 @@
       "maxPercent": 100
     },
     {
+      "wma": "Freddie Black Choctaw Island WMA",
+      "wmaKey": "choctaw island",
+      "units": 7,
+      "avgPercent": 63,
+      "maxPercent": 95
+    },
+    {
       "wma": "Galla Creek WMA",
       "wmaKey": "galla creek",
       "units": 1,
       "avgPercent": 60,
       "maxPercent": 60
-    },
-    {
-      "wma": "Freddie Black Choctaw Island WMA",
-      "wmaKey": "choctaw island",
-      "units": 7,
-      "avgPercent": 59,
-      "maxPercent": 95
     },
     {
       "wma": "Prairie Bayou WMA",
@@ -2472,8 +2474,8 @@
       "wma": "Sheffield Nelson Dagmar WMA",
       "wmaKey": "dagmar",
       "units": 9,
-      "avgPercent": 51,
-      "maxPercent": 95
+      "avgPercent": 53,
+      "maxPercent": 100
     },
     {
       "wma": "Rex Hancock Black Swamp WMA",
