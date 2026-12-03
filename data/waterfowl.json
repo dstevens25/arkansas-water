@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-01T23:26:32.880Z",
+  "fetched": "2026-12-03T04:34:53.466Z",
   "source": "https://www.agfc.com/hunting/waterfowl/",
   "units": [
     {
@@ -947,8 +947,8 @@
       "unit": "Blacklands East",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "80% flooded",
-      "percent": 80,
+      "statusText": "100% flooded",
+      "percent": 100,
       "waterSource": "Surface Water",
       "plannedOperation": "10/19/2026",
       "wmaDisplay": "Petit Jean River WMA"
@@ -2107,8 +2107,8 @@
       "wmaKey": "big lake",
       "unit": "Below Highline GTR",
       "type": "gtr",
-      "statusText": "10% flooded. The gates are in place and the inlet pipes are open.",
-      "percent": 10,
+      "statusText": "25% flooded. The gates are in place and the inlet pipes are open.",
+      "percent": 25,
       "plannedOperation": "Week of Nov. 9th",
       "gaugeLink": "Gauge Link",
       "wmaDisplay": "Big Lake WMA"
@@ -2500,7 +2500,7 @@
       "wma": "Petit Jean River WMA",
       "wmaKey": "petit jean",
       "units": 8,
-      "avgPercent": 37,
+      "avgPercent": 39,
       "maxPercent": 100
     },
     {
@@ -2521,8 +2521,8 @@
       "wma": "Big Lake WMA",
       "wmaKey": "big lake",
       "units": 6,
-      "avgPercent": 3,
-      "maxPercent": 10
+      "avgPercent": 6,
+      "maxPercent": 25
     },
     {
       "wma": "Bell Slough WMA",
