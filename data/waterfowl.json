@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-04T09:30:13.818Z",
+  "fetched": "2026-12-04T22:58:36.424Z",
   "source": "https://www.agfc.com/hunting/waterfowl/",
   "units": [
     {
@@ -131,7 +131,7 @@
       "unit": "7",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "0% flooded. No rainfall",
+      "statusText": "0% flooded.",
       "percent": 0,
       "waterSource": "Rainfall",
       "plannedOperation": "10/01/2026",
@@ -143,7 +143,7 @@
       "unit": "8",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "0% flooded. No rainfall",
+      "statusText": "0% flooded.",
       "percent": 0,
       "waterSource": "Rainfall",
       "plannedOperation": "10/01/2026",
@@ -155,7 +155,7 @@
       "unit": "9",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "0% flooded. No rainfall",
+      "statusText": "0% flooded.",
       "percent": 0,
       "waterSource": "Rainfall",
       "plannedOperation": "10/01/2026",
@@ -167,7 +167,7 @@
       "unit": "10",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "0% flooded. No rainfall. GTR flooding to begin 11/9/26",
+      "statusText": "0% flooded. GTR flooding to begin 11/9/26",
       "percent": 0,
       "waterSource": "Rainfall",
       "plannedOperation": "TBD",
@@ -325,8 +325,8 @@
       "unit": "8C (Duck Trap)",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "0% flooded",
-      "percent": 0,
+      "statusText": "20% flooded",
+      "percent": 20,
       "waterSource": "Surface Water",
       "plannedOperation": "10/14/2026",
       "wmaDisplay": "Ed Gordon Point Remove WMA"
@@ -373,8 +373,8 @@
       "unit": "13C (Turkey Pond)",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "0% flooded",
-      "percent": 0,
+      "statusText": "30% flooded",
+      "percent": 30,
       "waterSource": "Surface Water",
       "plannedOperation": "10/14/2026",
       "wmaDisplay": "Ed Gordon Point Remove WMA"
@@ -385,8 +385,8 @@
       "unit": "Bobby's Pond",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "65% flooded. Actively pumping",
-      "percent": 65,
+      "statusText": "70% flooded. Actively pumping",
+      "percent": 70,
       "waterSource": "Surface Water",
       "plannedOperation": "10/14/2026",
       "wmaDisplay": "Ed Gordon Point Remove WMA"
@@ -409,8 +409,8 @@
       "unit": "Controversy Corner",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "20% flooded. Actively pumping",
-      "percent": 20,
+      "statusText": "80% flooded. Actively pumping",
+      "percent": 80,
       "waterSource": "Surface Water",
       "plannedOperation": "10/14/2026",
       "wmaDisplay": "Ed Gordon Point Remove WMA"
@@ -433,8 +433,8 @@
       "unit": "Mud pond",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "0% flooded",
-      "percent": 0,
+      "statusText": "80% flooded",
+      "percent": 80,
       "waterSource": "Surface Water",
       "plannedOperation": "10/14/2026",
       "wmaDisplay": "Ed Gordon Point Remove WMA"
@@ -469,8 +469,8 @@
       "unit": "Red gate",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "50% flooded. Actively pumping",
-      "percent": 50,
+      "statusText": "70% flooded. Actively pumping",
+      "percent": 70,
       "waterSource": "Surface Water",
       "plannedOperation": "10/14/2026",
       "wmaDisplay": "Ed Gordon Point Remove WMA"
@@ -805,8 +805,8 @@
       "unit": "Galla Creek WMA",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "60% flooded",
-      "percent": 60,
+      "statusText": "50% flooded",
+      "percent": 50,
       "waterSource": "Rainfall",
       "plannedOperation": "11/09/2026",
       "comments": "Flooded in 3 stages also acts as a GTR",
@@ -1007,8 +1007,8 @@
       "unit": "1",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "Fully flooded",
-      "percent": 100,
+      "statusText": "80% flooded",
+      "percent": 80,
       "waterSource": "Groundwater",
       "plannedOperation": "09/01/2026",
       "wmaDisplay": "Prairie Bayou WMA"
@@ -1019,8 +1019,8 @@
       "unit": "2",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "10% flooded and Actively pumping with small well",
-      "percent": 10,
+      "statusText": "20% flooded and Actively pumping with small well",
+      "percent": 20,
       "waterSource": "Rainfall",
       "plannedOperation": "10/05/2026",
       "comments": "Attempting to pump this unit",
@@ -1144,8 +1144,8 @@
       "unit": "A",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "70% flooded. Actively pumping. (holes A1, A4, A6, A7 are ready to hunt)",
-      "percent": 70,
+      "statusText": "80% flooded. Actively pumping. (holes A1, A4, A5, A6, A7 are ready to hunt)",
+      "percent": 80,
       "waterSource": "Surface Water",
       "plannedOperation": "10/19/2026",
       "wmaDisplay": "Steve N. Wilson Raft Creek Bottoms WMA"
@@ -1156,8 +1156,8 @@
       "unit": "B",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "50% flooded. Actively pumping. (holes B9, B12, B16, B18, B22, B24, B26 are ready to hunt) Pumping initiated 10/12/26",
-      "percent": 50,
+      "statusText": "60% flooded. Actively pumping. (holes B9, B12, B16, B17, B18, B20, B21, B22, B23, B24, B26 are ready to hunt)",
+      "percent": 60,
       "waterSource": "Surface Water",
       "plannedOperation": "10/19/2026",
       "wmaDisplay": "Steve N. Wilson Raft Creek Bottoms WMA"
@@ -1168,8 +1168,8 @@
       "unit": "C",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "70% flooded. Actively pumping. (holes C28, C29, C31, C32, C33, C34 ready to hunt)",
-      "percent": 70,
+      "statusText": "80% flooded. Actively pumping. (holes C27, C28, C29, C31, C32, C33, C34 ready to hunt)",
+      "percent": 80,
       "waterSource": "Surface Water",
       "plannedOperation": "10/19/2026",
       "wmaDisplay": "Steve N. Wilson Raft Creek Bottoms WMA"
@@ -1192,7 +1192,8 @@
       "unit": "E",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "No rainfall",
+      "statusText": "0% flooded",
+      "percent": 0,
       "waterSource": "Rainfall",
       "plannedOperation": "10/01/2026",
       "wmaDisplay": "Steve N. Wilson Raft Creek Bottoms WMA"
@@ -1203,7 +1204,8 @@
       "unit": "F",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "No rainfall",
+      "statusText": "0% flooded",
+      "percent": 0,
       "waterSource": "Rainfall",
       "plannedOperation": "10/01/2026",
       "wmaDisplay": "Steve N. Wilson Raft Creek Bottoms WMA"
@@ -1214,7 +1216,8 @@
       "unit": "G",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "No rainfall",
+      "statusText": "0% flooded",
+      "percent": 0,
       "waterSource": "Rainfall",
       "plannedOperation": "10/01/2026",
       "wmaDisplay": "Steve N. Wilson Raft Creek Bottoms WMA"
@@ -1225,7 +1228,8 @@
       "unit": "H",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "No rainfall",
+      "statusText": "0% flooded",
+      "percent": 0,
       "waterSource": "Rainfall",
       "plannedOperation": "10/01/2026",
       "wmaDisplay": "Steve N. Wilson Raft Creek Bottoms WMA"
@@ -1236,8 +1240,8 @@
       "unit": "Mobility-Impaired Unit",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "90% flooded. (Ready to hunt)",
-      "percent": 90,
+      "statusText": "100% flooded. (Ready to hunt)",
+      "percent": 100,
       "waterSource": "Groundwater",
       "plannedOperation": "10/26/2026",
       "comments": "Install boards 10/5/26 to attempt to catch rainwater; if none available pump starting 11/09/26",
@@ -1249,8 +1253,8 @@
       "unit": "Magellan",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "0% flooded. Gearhead is repaired and pumping is initiated on 12/1/26",
-      "percent": 0,
+      "statusText": "10% flooded. Gearhead is repaired and pumping is initiated on 12/1/26",
+      "percent": 10,
       "waterSource": "Surface Water",
       "plannedOperation": "10/26/2026",
       "wmaDisplay": "Steve N. Wilson Raft Creek Bottoms WMA"
@@ -1274,7 +1278,7 @@
       "type": "moist-soil",
       "section": "Moist-soil Units / Waterfowl Rest Areas (Closed to Hunting)",
       "huntingOpen": false,
-      "statusText": "0% Palarm Creek level too low to pump as of 11/6/26",
+      "statusText": "0% Palarm Creek level too low to pump as of 12/3/26",
       "percent": 0,
       "waterSource": "Surface Water",
       "plannedOperation": "10/26/2026",
@@ -1287,8 +1291,8 @@
       "type": "moist-soil",
       "section": "Moist-soil Units / Waterfowl Rest Areas (Closed to Hunting)",
       "huntingOpen": false,
-      "statusText": ">5% Palarm Creek level too low to pump as of 11/6/26",
-      "percent": 5,
+      "statusText": "20% Palarm Creek level too low to pump as of 12/3/26",
+      "percent": 20,
       "waterSource": "Surface Water",
       "plannedOperation": "10/26/2026",
       "wmaDisplay": "Bell Slough WMA"
@@ -1534,8 +1538,8 @@
       "type": "moist-soil",
       "section": "Moist-soil Units / Waterfowl Rest Areas (Closed to Hunting)",
       "huntingOpen": false,
-      "statusText": "60% flooded (bayou is out of water and wells are currently inoperable)",
-      "percent": 60,
+      "statusText": "70% flooded (flooding with two relifts, water levels may fluctuate due to flooding other units)",
+      "percent": 70,
       "waterSource": "Surface Water",
       "plannedOperation": "10/05/2026",
       "comments": "Millet was flown on twice during the summer months but had limited success due to severe drought conditions",
@@ -1560,9 +1564,10 @@
       "type": "moist-soil",
       "section": "Moist-soil Units / Waterfowl Rest Areas (Closed to Hunting)",
       "huntingOpen": false,
-      "statusText": "No water available",
+      "statusText": "Slowly adding water while not lowering water levels in unit 1",
       "waterSource": "Surface Water",
       "plannedOperation": "10/05/2026",
+      "comments": "Flooding initiated on 12/4/26",
       "wmaDisplay": "George H. Dunklin Jr. Bayou Meto WMA"
     },
     {
@@ -2098,8 +2103,8 @@
       "wmaKey": "big lake",
       "unit": "Above Highline GTR",
       "type": "gtr",
-      "statusText": "0% flooded. The gates are in place and the inlet pipes are open.",
-      "percent": 0,
+      "statusText": "10% flooded. The gates are in place and the inlet pipes are open.",
+      "percent": 10,
       "plannedOperation": "Week of Nov. 9th",
       "gaugeLink": "Gauge Link",
       "wmaDisplay": "Big Lake WMA"
@@ -2109,8 +2114,8 @@
       "wmaKey": "big lake",
       "unit": "Below Highline GTR",
       "type": "gtr",
-      "statusText": "25% flooded. The gates are in place and the inlet pipes are open.",
-      "percent": 25,
+      "statusText": "40% flooded. The gates are in place and the inlet pipes are open.",
+      "percent": 40,
       "plannedOperation": "Week of Nov. 9th",
       "gaugeLink": "Gauge Link",
       "wmaDisplay": "Big Lake WMA"
@@ -2443,13 +2448,6 @@
       "maxPercent": 95
     },
     {
-      "wma": "Steve N. Wilson Raft Creek Bottoms WMA",
-      "wmaKey": "raft creek",
-      "units": 7,
-      "avgPercent": 68,
-      "maxPercent": 100
-    },
-    {
       "wma": "Freddie Black Choctaw Island WMA",
       "wmaKey": "choctaw island",
       "units": 7,
@@ -2457,17 +2455,10 @@
       "maxPercent": 95
     },
     {
-      "wma": "Galla Creek WMA",
-      "wmaKey": "galla creek",
-      "units": 1,
-      "avgPercent": 60,
-      "maxPercent": 60
-    },
-    {
-      "wma": "Prairie Bayou WMA",
-      "wmaKey": "prairie bayou",
-      "units": 2,
-      "avgPercent": 55,
+      "wma": "Ed Gordon Point Remove WMA",
+      "wmaKey": "point remove",
+      "units": 23,
+      "avgPercent": 56,
       "maxPercent": 100
     },
     {
@@ -2478,6 +2469,20 @@
       "maxPercent": 100
     },
     {
+      "wma": "Galla Creek WMA",
+      "wmaKey": "galla creek",
+      "units": 1,
+      "avgPercent": 50,
+      "maxPercent": 50
+    },
+    {
+      "wma": "Prairie Bayou WMA",
+      "wmaKey": "prairie bayou",
+      "units": 2,
+      "avgPercent": 50,
+      "maxPercent": 80
+    },
+    {
       "wma": "Rex Hancock Black Swamp WMA",
       "wmaKey": "black swamp",
       "units": 2,
@@ -2485,10 +2490,10 @@
       "maxPercent": 95
     },
     {
-      "wma": "Ed Gordon Point Remove WMA",
-      "wmaKey": "point remove",
-      "units": 23,
-      "avgPercent": 47,
+      "wma": "Steve N. Wilson Raft Creek Bottoms WMA",
+      "wmaKey": "raft creek",
+      "units": 11,
+      "avgPercent": 48,
       "maxPercent": 100
     },
     {
@@ -2506,6 +2511,13 @@
       "maxPercent": 100
     },
     {
+      "wma": "Big Lake WMA",
+      "wmaKey": "big lake",
+      "units": 6,
+      "avgPercent": 10,
+      "maxPercent": 40
+    },
+    {
       "wma": "Sulphur River WMA",
       "wmaKey": "sulphur river",
       "units": 1,
@@ -2520,18 +2532,11 @@
       "maxPercent": 50
     },
     {
-      "wma": "Big Lake WMA",
-      "wmaKey": "big lake",
-      "units": 6,
-      "avgPercent": 6,
-      "maxPercent": 25
-    },
-    {
       "wma": "Bell Slough WMA",
       "wmaKey": "bell slough",
       "units": 3,
-      "avgPercent": 2,
-      "maxPercent": 5
+      "avgPercent": 7,
+      "maxPercent": 20
     },
     {
       "wma": "Dr. Lester Sitzes III Bois D'Arc WMA",
