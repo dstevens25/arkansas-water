@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-06T14:09:52.783Z",
+  "fetched": "2026-12-06T22:37:43.929Z",
   "source": "https://www.agfc.com/hunting/waterfowl/",
   "units": [
     {
@@ -1564,7 +1564,8 @@
       "type": "moist-soil",
       "section": "Moist-soil Units / Waterfowl Rest Areas (Closed to Hunting)",
       "huntingOpen": false,
-      "statusText": "Slowly adding water while not lowering water levels in unit 1",
+      "statusText": "50% flooded: adding water while not lowering water levels in unit 1",
+      "percent": 50,
       "waterSource": "Surface Water",
       "plannedOperation": "10/05/2026",
       "comments": "Flooding initiated on 12/4/26",
@@ -2443,8 +2444,8 @@
     {
       "wma": "George H. Dunklin Jr. Bayou Meto WMA",
       "wmaKey": "bayou meto",
-      "units": 21,
-      "avgPercent": 71,
+      "units": 22,
+      "avgPercent": 70,
       "maxPercent": 95
     },
     {
