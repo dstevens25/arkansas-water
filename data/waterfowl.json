@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-06T22:37:43.929Z",
+  "fetched": "2026-12-07T16:38:34.041Z",
   "source": "https://www.agfc.com/hunting/waterfowl/",
   "units": [
     {
@@ -661,8 +661,8 @@
       "unit": "6",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "80% flooded and actively pumping",
-      "percent": 80,
+      "statusText": "90% flooded",
+      "percent": 90,
       "waterSource": "Surface Water",
       "plannedOperation": "10/05/2026",
       "wmaDisplay": "Frog Bayou WMA"
@@ -685,8 +685,8 @@
       "unit": "9 (Draw)",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "75% and actively pumping",
-      "percent": 75,
+      "statusText": "90% flooded",
+      "percent": 90,
       "waterSource": "Surface Water",
       "plannedOperation": "10/05/2026",
       "wmaDisplay": "Frog Bayou WMA"
@@ -697,8 +697,8 @@
       "unit": "10",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "0%",
-      "percent": 0,
+      "statusText": "20% and actively pumping",
+      "percent": 20,
       "waterSource": "Surface Water",
       "plannedOperation": "10/05/2026",
       "wmaDisplay": "Frog Bayou WMA"
@@ -733,8 +733,8 @@
       "unit": "13",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "30% flooded",
-      "percent": 30,
+      "statusText": "20% flooded",
+      "percent": 20,
       "waterSource": "Surface Water",
       "plannedOperation": "10/05/2026",
       "wmaDisplay": "Frog Bayou WMA"
@@ -769,8 +769,8 @@
       "unit": "Youth Unit (Draw) 18",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "0% and actively pumping when water is available",
-      "percent": 0,
+      "statusText": "10% and actively pumping when water is available",
+      "percent": 10,
       "waterSource": "Surface Water",
       "plannedOperation": "10/05/2026",
       "wmaDisplay": "Frog Bayou WMA"
@@ -2501,7 +2501,7 @@
       "wma": "Frog Bayou WMA",
       "wmaKey": "frog bayou",
       "units": 21,
-      "avgPercent": 44,
+      "avgPercent": 46,
       "maxPercent": 100
     },
     {
