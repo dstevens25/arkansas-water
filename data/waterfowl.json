@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-07T16:38:34.041Z",
+  "fetched": "2026-12-08T16:12:14.196Z",
   "source": "https://www.agfc.com/hunting/waterfowl/",
   "units": [
     {
@@ -8,8 +8,8 @@
       "unit": "North of Bridge",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "GTR flooding to begin 11/12/26. 0% flooded",
-      "percent": 0,
+      "statusText": "GTR flooding to begin 11/12/26. 100% flooded",
+      "percent": 100,
       "waterSource": "GTR",
       "plannedOperation": "TBD",
       "comments": "Floods with GTR",
@@ -21,8 +21,8 @@
       "unit": "Simmons Field North",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "No rainfall. 10% flooded",
-      "percent": 10,
+      "statusText": "100% flooded",
+      "percent": 100,
       "waterSource": "Rainfall",
       "plannedOperation": "10/05/2026",
       "comments": "Boat ramp may be blocked while a pump is in use",
@@ -34,8 +34,8 @@
       "unit": "Simmons",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "No rainfall. 0% flooded",
-      "percent": 0,
+      "statusText": "100% flooded",
+      "percent": 100,
       "waterSource": "Rainfall",
       "plannedOperation": "10/05/2026",
       "wmaDisplay": "Big Lake WMA"
@@ -46,8 +46,8 @@
       "unit": "Simmons Field South",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "No rainfall. 0% flooded",
-      "percent": 0,
+      "statusText": "100% flooded",
+      "percent": 100,
       "waterSource": "Rainfall",
       "plannedOperation": "10/05/2026",
       "wmaDisplay": "Big Lake WMA"
@@ -58,7 +58,7 @@
       "unit": "1",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "0% flooded. No surface water available.",
+      "statusText": "0% flooded",
       "percent": 0,
       "waterSource": "Surface Water",
       "plannedOperation": "10/05/2026",
@@ -70,8 +70,8 @@
       "unit": "2",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "0% flooded. No surface water available.",
-      "percent": 0,
+      "statusText": "20% flooded and actively pumping",
+      "percent": 20,
       "waterSource": "Surface Water",
       "plannedOperation": "10/05/2026",
       "wmaDisplay": "Cypress Bayou WMA"
@@ -82,7 +82,7 @@
       "unit": "3",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "0% flooded. No surface water available.",
+      "statusText": "0% flooded",
       "percent": 0,
       "waterSource": "Surface Water",
       "plannedOperation": "10/05/2026",
@@ -94,8 +94,8 @@
       "unit": "4",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "0% flooded. No surface water available.",
-      "percent": 0,
+      "statusText": "40% flooded and actively pumping",
+      "percent": 40,
       "waterSource": "Surface Water",
       "plannedOperation": "10/05/2026",
       "wmaDisplay": "Cypress Bayou WMA"
@@ -106,7 +106,7 @@
       "unit": "5",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "0% flooded. No surface water available.",
+      "statusText": "0% flooded",
       "percent": 0,
       "waterSource": "Surface Water",
       "plannedOperation": "10/05/2026",
@@ -1144,8 +1144,8 @@
       "unit": "A",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "80% flooded. Actively pumping. (holes A1, A4, A5, A6, A7 are ready to hunt)",
-      "percent": 80,
+      "statusText": "95% flooded. Actively pumping. (holes A1, A4, A5, A6, A7 are ready to hunt)",
+      "percent": 95,
       "waterSource": "Surface Water",
       "plannedOperation": "10/19/2026",
       "wmaDisplay": "Steve N. Wilson Raft Creek Bottoms WMA"
@@ -1253,8 +1253,8 @@
       "unit": "Magellan",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "10% flooded. Gearhead is repaired and pumping is initiated on 12/1/26",
-      "percent": 10,
+      "statusText": "50% flooded. Gearhead is repaired and pumping is initiated on 12/1/26",
+      "percent": 50,
       "waterSource": "Surface Water",
       "plannedOperation": "10/26/2026",
       "wmaDisplay": "Steve N. Wilson Raft Creek Bottoms WMA"
@@ -1538,7 +1538,7 @@
       "type": "moist-soil",
       "section": "Moist-soil Units / Waterfowl Rest Areas (Closed to Hunting)",
       "huntingOpen": false,
-      "statusText": "70% flooded (flooding with two relifts, water levels may fluctuate due to flooding other units)",
+      "statusText": "70% flooded (flooding with one relift, water levels may fluctuate due to flooding other units)",
       "percent": 70,
       "waterSource": "Surface Water",
       "plannedOperation": "10/05/2026",
@@ -1564,8 +1564,8 @@
       "type": "moist-soil",
       "section": "Moist-soil Units / Waterfowl Rest Areas (Closed to Hunting)",
       "huntingOpen": false,
-      "statusText": "50% flooded: adding water while not lowering water levels in unit 1",
-      "percent": 50,
+      "statusText": "80% flooded",
+      "percent": 80,
       "waterSource": "Surface Water",
       "plannedOperation": "10/05/2026",
       "comments": "Flooding initiated on 12/4/26",
@@ -1590,7 +1590,7 @@
       "type": "moist-soil",
       "section": "Moist-soil Units / Waterfowl Rest Areas (Closed to Hunting)",
       "huntingOpen": false,
-      "statusText": "No water available",
+      "statusText": "Actively flooding while not lowering levels in unit 1",
       "waterSource": "Surface Water",
       "plannedOperation": "10/05/2026",
       "wmaDisplay": "George H. Dunklin Jr. Bayou Meto WMA"
@@ -1615,8 +1615,8 @@
       "type": "moist-soil",
       "section": "Moist-soil Units / Waterfowl Rest Areas (Closed to Hunting)",
       "huntingOpen": false,
-      "statusText": "95% flooded",
-      "percent": 95,
+      "statusText": "100% flooded",
+      "percent": 100,
       "waterSource": "Surface Water",
       "plannedOperation": "10/05/2026",
       "wmaDisplay": "George H. Dunklin Jr. Bayou Meto WMA"
@@ -1628,8 +1628,8 @@
       "type": "moist-soil",
       "section": "Moist-soil Units / Waterfowl Rest Areas (Closed to Hunting)",
       "huntingOpen": false,
-      "statusText": "95% flooded",
-      "percent": 95,
+      "statusText": "100% flooded",
+      "percent": 100,
       "waterSource": "Surface Water",
       "plannedOperation": "10/05/2026",
       "wmaDisplay": "George H. Dunklin Jr. Bayou Meto WMA"
@@ -1641,8 +1641,8 @@
       "type": "moist-soil",
       "section": "Moist-soil Units / Waterfowl Rest Areas (Closed to Hunting)",
       "huntingOpen": false,
-      "statusText": "95% flooded",
-      "percent": 95,
+      "statusText": "100% flooded",
+      "percent": 100,
       "waterSource": "Surface Water",
       "plannedOperation": "10/05/2026",
       "wmaDisplay": "George H. Dunklin Jr. Bayou Meto WMA"
@@ -1654,8 +1654,8 @@
       "type": "moist-soil",
       "section": "Moist-soil Units / Waterfowl Rest Areas (Closed to Hunting)",
       "huntingOpen": false,
-      "statusText": "95% flooded",
-      "percent": 95,
+      "statusText": "100% flooded",
+      "percent": 100,
       "waterSource": "Surface Water",
       "plannedOperation": "10/05/2026",
       "wmaDisplay": "George H. Dunklin Jr. Bayou Meto WMA"
@@ -1667,8 +1667,8 @@
       "type": "moist-soil",
       "section": "Moist-soil Units / Waterfowl Rest Areas (Closed to Hunting)",
       "huntingOpen": false,
-      "statusText": "95% flooded",
-      "percent": 95,
+      "statusText": "100% flooded",
+      "percent": 100,
       "waterSource": "Surface Water",
       "plannedOperation": "10/05/2026",
       "wmaDisplay": "George H. Dunklin Jr. Bayou Meto WMA"
@@ -1680,8 +1680,8 @@
       "type": "moist-soil",
       "section": "Moist-soil Units / Waterfowl Rest Areas (Closed to Hunting)",
       "huntingOpen": false,
-      "statusText": "95% flooded",
-      "percent": 95,
+      "statusText": "100% flooded",
+      "percent": 100,
       "waterSource": "Surface Water",
       "plannedOperation": "10/05/2026",
       "wmaDisplay": "George H. Dunklin Jr. Bayou Meto WMA"
@@ -1693,8 +1693,8 @@
       "type": "moist-soil",
       "section": "Moist-soil Units / Waterfowl Rest Areas (Closed to Hunting)",
       "huntingOpen": false,
-      "statusText": "95% flooded",
-      "percent": 95,
+      "statusText": "100% flooded",
+      "percent": 100,
       "waterSource": "Surface Water",
       "plannedOperation": "10/05/2026",
       "wmaDisplay": "George H. Dunklin Jr. Bayou Meto WMA"
@@ -1706,8 +1706,8 @@
       "type": "moist-soil",
       "section": "Moist-soil Units / Waterfowl Rest Areas (Closed to Hunting)",
       "huntingOpen": false,
-      "statusText": "95% flooded",
-      "percent": 95,
+      "statusText": "100% flooded",
+      "percent": 100,
       "waterSource": "Surface Water",
       "plannedOperation": "10/05/2026",
       "wmaDisplay": "George H. Dunklin Jr. Bayou Meto WMA"
@@ -1719,8 +1719,8 @@
       "type": "moist-soil",
       "section": "Moist-soil Units / Waterfowl Rest Areas (Closed to Hunting)",
       "huntingOpen": false,
-      "statusText": "95% flooded",
-      "percent": 95,
+      "statusText": "100% flooded",
+      "percent": 100,
       "waterSource": "Surface Water",
       "plannedOperation": "10/05/2026",
       "wmaDisplay": "George H. Dunklin Jr. Bayou Meto WMA"
@@ -1732,8 +1732,8 @@
       "type": "moist-soil",
       "section": "Moist-soil Units / Waterfowl Rest Areas (Closed to Hunting)",
       "huntingOpen": false,
-      "statusText": "95% flooded",
-      "percent": 95,
+      "statusText": "100% flooded",
+      "percent": 100,
       "waterSource": "Surface Water",
       "plannedOperation": "10/05/2026",
       "wmaDisplay": "George H. Dunklin Jr. Bayou Meto WMA"
@@ -1745,8 +1745,8 @@
       "type": "moist-soil",
       "section": "Moist-soil Units / Waterfowl Rest Areas (Closed to Hunting)",
       "huntingOpen": false,
-      "statusText": "95% flooded",
-      "percent": 95,
+      "statusText": "100% flooded",
+      "percent": 100,
       "waterSource": "Surface Water",
       "plannedOperation": "10/05/2026",
       "wmaDisplay": "George H. Dunklin Jr. Bayou Meto WMA"
@@ -1758,8 +1758,8 @@
       "type": "moist-soil",
       "section": "Moist-soil Units / Waterfowl Rest Areas (Closed to Hunting)",
       "huntingOpen": false,
-      "statusText": "95% flooded",
-      "percent": 95,
+      "statusText": "100% flooded",
+      "percent": 100,
       "waterSource": "Surface Water",
       "plannedOperation": "10/05/2026",
       "wmaDisplay": "George H. Dunklin Jr. Bayou Meto WMA"
@@ -1771,8 +1771,8 @@
       "type": "moist-soil",
       "section": "Moist-soil Units / Waterfowl Rest Areas (Closed to Hunting)",
       "huntingOpen": false,
-      "statusText": "95% flooded",
-      "percent": 95,
+      "statusText": "100% flooded",
+      "percent": 100,
       "waterSource": "Surface Water",
       "plannedOperation": "10/05/2026",
       "wmaDisplay": "George H. Dunklin Jr. Bayou Meto WMA"
@@ -1784,8 +1784,8 @@
       "type": "moist-soil",
       "section": "Moist-soil Units / Waterfowl Rest Areas (Closed to Hunting)",
       "huntingOpen": false,
-      "statusText": "95% flooded",
-      "percent": 95,
+      "statusText": "100% flooded",
+      "percent": 100,
       "waterSource": "Surface Water",
       "plannedOperation": "10/05/2026",
       "wmaDisplay": "George H. Dunklin Jr. Bayou Meto WMA"
@@ -1913,7 +1913,8 @@
       "type": "moist-soil",
       "section": "Moist-soil Units / Waterfowl Rest Areas (Closed to Hunting)",
       "huntingOpen": false,
-      "statusText": "Lake Charles water levels too low to allow releases",
+      "statusText": "50%",
+      "percent": 50,
       "waterSource": "Surface Water",
       "plannedOperation": "10/14/2026",
       "wmaDisplay": "Shirey Bay Rainey Brake WMA"
@@ -1949,7 +1950,8 @@
       "type": "moist-soil",
       "section": "Moist-soil Units / Waterfowl Rest Areas (Closed to Hunting)",
       "huntingOpen": false,
-      "statusText": "Lake Charles water levels too low to allow releases",
+      "statusText": "50%",
+      "percent": 50,
       "waterSource": "Surface Water",
       "plannedOperation": "10/14/2026",
       "wmaDisplay": "Shirey Bay Rainey Brake WMA"
@@ -2104,8 +2106,8 @@
       "wmaKey": "big lake",
       "unit": "Above Highline GTR",
       "type": "gtr",
-      "statusText": "10% flooded. The gates are in place and the inlet pipes are open.",
-      "percent": 10,
+      "statusText": "100% flooded. The gates are in place and the inlet pipes are open.",
+      "percent": 100,
       "plannedOperation": "Week of Nov. 9th",
       "gaugeLink": "Gauge Link",
       "wmaDisplay": "Big Lake WMA"
@@ -2115,8 +2117,8 @@
       "wmaKey": "big lake",
       "unit": "Below Highline GTR",
       "type": "gtr",
-      "statusText": "40% flooded. The gates are in place and the inlet pipes are open.",
-      "percent": 40,
+      "statusText": "100% flooded. The gates are in place and the inlet pipes are open.",
+      "percent": 100,
       "plannedOperation": "Week of Nov. 9th",
       "gaugeLink": "Gauge Link",
       "wmaDisplay": "Big Lake WMA"
@@ -2126,7 +2128,7 @@
       "wmaKey": "cut‐off creek",
       "unit": "Cut‐Off Creek GTR",
       "type": "gtr",
-      "statusText": "0% flooded. Water control structure open.",
+      "statusText": "0% flooded. Water control closed Dec. 1, sloughs are full",
       "percent": 0,
       "plannedOperation": "Dec. 1 (established date since 2017 on three southernmost WMAs due to later dormancy)",
       "wmaDisplay": "Cut‐Off Creek WMA"
@@ -2242,8 +2244,8 @@
       "wmaKey": "bayou deview",
       "unit": "South Oliver GTR",
       "type": "gtr",
-      "statusText": "0% flooded.  Boards were added Dec. 1. The WMA is rainfall dependent.",
-      "percent": 0,
+      "statusText": "10% flooded and rising.  Most of the water is located within the natural slough and north end area.  Boards were added Dec. 1. The WMA is rainfall dependent.",
+      "percent": 10,
       "plannedOperation": "Dec. 1",
       "gaugeLink": "Gauge Link",
       "wmaDisplay": "Earl Buss Bayou DeView WMA"
@@ -2253,8 +2255,8 @@
       "wmaKey": "bayou deview",
       "unit": "Thompson Tract GTR",
       "type": "gtr",
-      "statusText": "0% flooded.  Boards were added Dec. 1. The WMA is rainfall dependent.",
-      "percent": 0,
+      "statusText": "30% flooded.  Boards were added Dec. 1. The WMA is rainfall dependent.",
+      "percent": 30,
       "plannedOperation": "Dec. 1",
       "gaugeLink": "Gauge Link",
       "wmaDisplay": "Earl Buss Bayou DeView WMA"
@@ -2344,7 +2346,7 @@
       "wmaKey": "seven devils",
       "unit": "Seven Devils GTR",
       "type": "gtr",
-      "statusText": "0% flooded. Water Control Structure Open",
+      "statusText": "0% flooded. Water control structure closed Dec. 1, no water in boat lanes",
       "percent": 0,
       "plannedOperation": "> Dec. 1, variable water‐management plan (one of 3 later WMAs in south AR)",
       "wmaDisplay": "Seven Devils WMA"
@@ -2414,6 +2416,13 @@
   ],
   "wmaSummary": [
     {
+      "wma": "Big Lake WMA",
+      "wmaKey": "big lake",
+      "units": 6,
+      "avgPercent": 100,
+      "maxPercent": 100
+    },
+    {
       "wma": "Dardanelle WMA",
       "wmaKey": "dardanelle",
       "units": 8,
@@ -2428,11 +2437,11 @@
       "maxPercent": 90
     },
     {
-      "wma": "Shirey Bay Rainey Brake WMA",
-      "wmaKey": "shirey bay",
-      "units": 2,
-      "avgPercent": 90,
-      "maxPercent": 90
+      "wma": "George H. Dunklin Jr. Bayou Meto WMA",
+      "wmaKey": "bayou meto",
+      "units": 22,
+      "avgPercent": 75,
+      "maxPercent": 100
     },
     {
       "wma": "Dave Donaldson Black River WMA",
@@ -2442,11 +2451,11 @@
       "maxPercent": 100
     },
     {
-      "wma": "George H. Dunklin Jr. Bayou Meto WMA",
-      "wmaKey": "bayou meto",
-      "units": 22,
+      "wma": "Shirey Bay Rainey Brake WMA",
+      "wmaKey": "shirey bay",
+      "units": 4,
       "avgPercent": 70,
-      "maxPercent": 95
+      "maxPercent": 90
     },
     {
       "wma": "Freddie Black Choctaw Island WMA",
@@ -2466,6 +2475,13 @@
       "wma": "Sheffield Nelson Dagmar WMA",
       "wmaKey": "dagmar",
       "units": 9,
+      "avgPercent": 53,
+      "maxPercent": 100
+    },
+    {
+      "wma": "Steve N. Wilson Raft Creek Bottoms WMA",
+      "wmaKey": "raft creek",
+      "units": 11,
       "avgPercent": 53,
       "maxPercent": 100
     },
@@ -2491,13 +2507,6 @@
       "maxPercent": 95
     },
     {
-      "wma": "Steve N. Wilson Raft Creek Bottoms WMA",
-      "wmaKey": "raft creek",
-      "units": 11,
-      "avgPercent": 48,
-      "maxPercent": 100
-    },
-    {
       "wma": "Frog Bayou WMA",
       "wmaKey": "frog bayou",
       "units": 21,
@@ -2512,11 +2521,18 @@
       "maxPercent": 100
     },
     {
-      "wma": "Big Lake WMA",
-      "wmaKey": "big lake",
-      "units": 6,
-      "avgPercent": 10,
-      "maxPercent": 40
+      "wma": "Earl Buss Bayou DeView WMA",
+      "wmaKey": "bayou deview",
+      "units": 2,
+      "avgPercent": 20,
+      "maxPercent": 30
+    },
+    {
+      "wma": "Cypress Bayou WMA",
+      "wmaKey": "cypress bayou",
+      "units": 12,
+      "avgPercent": 12,
+      "maxPercent": 50
     },
     {
       "wma": "Sulphur River WMA",
@@ -2524,13 +2540,6 @@
       "units": 1,
       "avgPercent": 10,
       "maxPercent": 10
-    },
-    {
-      "wma": "Cypress Bayou WMA",
-      "wmaKey": "cypress bayou",
-      "units": 12,
-      "avgPercent": 7,
-      "maxPercent": 50
     },
     {
       "wma": "Bell Slough WMA",
@@ -2563,13 +2572,6 @@
     {
       "wma": "Dr. Lester Sitzes, III Bois D' Arc WMA",
       "wmaKey": "dr. lester sitzes, iii bois d' arc",
-      "units": 2,
-      "avgPercent": 0,
-      "maxPercent": 0
-    },
-    {
-      "wma": "Earl Buss Bayou DeView WMA",
-      "wmaKey": "bayou deview",
       "units": 2,
       "avgPercent": 0,
       "maxPercent": 0
