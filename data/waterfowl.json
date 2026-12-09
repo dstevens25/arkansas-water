@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-08T16:12:14.196Z",
+  "fetched": "2026-12-09T18:40:50.325Z",
   "source": "https://www.agfc.com/hunting/waterfowl/",
   "units": [
     {
@@ -204,8 +204,8 @@
       "unit": "Knobel 1",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "20% flooded.",
-      "percent": 20,
+      "statusText": "60% flooded.",
+      "percent": 60,
       "waterSource": "Rainfall",
       "plannedOperation": "10/01/2026",
       "wmaDisplay": "Dave Donaldson Black River WMA"
@@ -216,8 +216,8 @@
       "unit": "Knobel 2",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "20% flooded.",
-      "percent": 20,
+      "statusText": "60% flooded.",
+      "percent": 60,
       "waterSource": "Rainfall",
       "plannedOperation": "10/01/2026",
       "wmaDisplay": "Dave Donaldson Black River WMA"
@@ -228,8 +228,8 @@
       "unit": "Knobel 3",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "20% flooded.",
-      "percent": 20,
+      "statusText": "60% flooded.",
+      "percent": 60,
       "waterSource": "Rainfall",
       "plannedOperation": "10/01/2026",
       "wmaDisplay": "Dave Donaldson Black River WMA"
@@ -265,8 +265,8 @@
       "unit": "5",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "15% flooded. Actively pumping",
-      "percent": 15,
+      "statusText": "60% flooded. Actively pumping",
+      "percent": 60,
       "waterSource": "Surface Water",
       "plannedOperation": "10/14/2026",
       "wmaDisplay": "Ed Gordon Point Remove WMA"
@@ -301,8 +301,8 @@
       "unit": "8A (Duck Trap)",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "75% flooded. Actively pumping",
-      "percent": 75,
+      "statusText": "95% flooded.",
+      "percent": 95,
       "waterSource": "Surface Water",
       "plannedOperation": "10/14/2026",
       "wmaDisplay": "Ed Gordon Point Remove WMA"
@@ -325,8 +325,8 @@
       "unit": "8C (Duck Trap)",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "20% flooded",
-      "percent": 20,
+      "statusText": "60% flooded. Actively pumping",
+      "percent": 60,
       "waterSource": "Surface Water",
       "plannedOperation": "10/14/2026",
       "wmaDisplay": "Ed Gordon Point Remove WMA"
@@ -337,8 +337,8 @@
       "unit": "9",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "70% flooded",
-      "percent": 70,
+      "statusText": "95% flooded",
+      "percent": 95,
       "waterSource": "Surface Water",
       "plannedOperation": "10/14/2026",
       "wmaDisplay": "Ed Gordon Point Remove WMA"
@@ -349,7 +349,7 @@
       "unit": "13A (Turkey Pond)",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "80% flooded. Actively pumping",
+      "statusText": "80% flooded.",
       "percent": 80,
       "waterSource": "Surface Water",
       "plannedOperation": "10/14/2026",
@@ -373,8 +373,8 @@
       "unit": "13C (Turkey Pond)",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "30% flooded",
-      "percent": 30,
+      "statusText": "70% flooded. Actively pumping",
+      "percent": 70,
       "waterSource": "Surface Water",
       "plannedOperation": "10/14/2026",
       "wmaDisplay": "Ed Gordon Point Remove WMA"
@@ -385,8 +385,8 @@
       "unit": "Bobby's Pond",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "70% flooded. Actively pumping",
-      "percent": 70,
+      "statusText": "90% flooded. Actively pumping",
+      "percent": 90,
       "waterSource": "Surface Water",
       "plannedOperation": "10/14/2026",
       "wmaDisplay": "Ed Gordon Point Remove WMA"
@@ -397,8 +397,8 @@
       "unit": "Cedar Ridge",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "70% flooded",
-      "percent": 70,
+      "statusText": "80% flooded. Actively pumping",
+      "percent": 80,
       "waterSource": "Surface Water",
       "plannedOperation": "10/14/2026",
       "wmaDisplay": "Ed Gordon Point Remove WMA"
@@ -409,8 +409,8 @@
       "unit": "Controversy Corner",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "80% flooded. Actively pumping",
-      "percent": 80,
+      "statusText": "90% flooded. Actively pumping",
+      "percent": 90,
       "waterSource": "Surface Water",
       "plannedOperation": "10/14/2026",
       "wmaDisplay": "Ed Gordon Point Remove WMA"
@@ -445,8 +445,8 @@
       "unit": "Pig Trough",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "60% flooded. Actively pumping",
-      "percent": 60,
+      "statusText": "80% flooded. Actively pumping",
+      "percent": 80,
       "waterSource": "Surface Water",
       "plannedOperation": "10/14/2026",
       "wmaDisplay": "Ed Gordon Point Remove WMA"
@@ -469,8 +469,8 @@
       "unit": "Red gate",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "70% flooded. Actively pumping",
-      "percent": 70,
+      "statusText": "85% flooded. Actively pumping",
+      "percent": 85,
       "waterSource": "Surface Water",
       "plannedOperation": "10/14/2026",
       "wmaDisplay": "Ed Gordon Point Remove WMA"
@@ -493,8 +493,8 @@
       "unit": "Salt Lick",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "85% flooded",
-      "percent": 85,
+      "statusText": "90% flooded",
+      "percent": 90,
       "waterSource": "Surface Water",
       "plannedOperation": "10/14/2026",
       "wmaDisplay": "Ed Gordon Point Remove WMA"
@@ -805,8 +805,8 @@
       "unit": "Galla Creek WMA",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "50% flooded",
-      "percent": 50,
+      "statusText": "75% flooded",
+      "percent": 75,
       "waterSource": "Rainfall",
       "plannedOperation": "11/09/2026",
       "comments": "Flooded in 3 stages also acts as a GTR",
@@ -829,7 +829,7 @@
       "unit": "1",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "0% flooded, it's raining though!!",
+      "statusText": "0% flooded,",
       "percent": 0,
       "waterSource": "Rainfall",
       "plannedOperation": "10/05/2026",
@@ -2148,8 +2148,8 @@
       "wmaKey": "cypress bayou",
       "unit": "Brookings GTR",
       "type": "gtr",
-      "statusText": "30% Flooded. Water control strucutures closed.",
-      "percent": 30,
+      "statusText": "85% Flooded. Water control strucutures closed.",
+      "percent": 85,
       "plannedOperation": "Week of Nov. 9th",
       "wmaDisplay": "Cypress Bayou WMA"
     },
@@ -2213,8 +2213,8 @@
       "wmaKey": "black river",
       "unit": "Winchester GTR",
       "type": "gtr",
-      "statusText": "20% Flooded. Water control structures closed.",
-      "percent": 20,
+      "statusText": "40% Flooded. Water control structures closed.",
+      "percent": 40,
       "plannedOperation": "Week of Nov. 9th",
       "gaugeLink": "Gauge Link",
       "wmaDisplay": "Dave Donaldson Black River WMA"
@@ -2224,8 +2224,8 @@
       "wmaKey": "dr. lester sitzes, iii bois d' arc",
       "unit": "Bois d'Arc Lower GTR",
       "type": "gtr",
-      "statusText": "0% flooded.  water control structures are closed",
-      "percent": 0,
+      "statusText": "10% flooded.  water control structures are closed and water is being released from Bois D Arc Lake",
+      "percent": 10,
       "plannedOperation": "Dec. 1 (established date since 2017 on three southernmost WMAs due to later dormancy)",
       "wmaDisplay": "Dr. Lester Sitzes, III Bois D' Arc WMA"
     },
@@ -2234,8 +2234,8 @@
       "wmaKey": "dr. lester sitzes, iii bois d' arc",
       "unit": "Bois d'Arc Upper GTR",
       "type": "gtr",
-      "statusText": "0% flooded.  water control structures are closed",
-      "percent": 0,
+      "statusText": "5% flooded.  water control structures are closed",
+      "percent": 5,
       "plannedOperation": "Dec. 1 (established date since 2017 on three southernmost WMAs due to later dormancy)",
       "wmaDisplay": "Dr. Lester Sitzes, III Bois D' Arc WMA"
     },
@@ -2255,8 +2255,8 @@
       "wmaKey": "bayou deview",
       "unit": "Thompson Tract GTR",
       "type": "gtr",
-      "statusText": "30% flooded.  Boards were added Dec. 1. The WMA is rainfall dependent.",
-      "percent": 30,
+      "statusText": "10% flooded.  Boards were added Dec. 1. The WMA is rainfall dependent.",
+      "percent": 10,
       "plannedOperation": "Dec. 1",
       "gaugeLink": "Gauge Link",
       "wmaDisplay": "Earl Buss Bayou DeView WMA"
@@ -2437,17 +2437,24 @@
       "maxPercent": 90
     },
     {
+      "wma": "Dave Donaldson Black River WMA",
+      "wmaKey": "black river",
+      "units": 15,
+      "avgPercent": 81,
+      "maxPercent": 100
+    },
+    {
+      "wma": "Galla Creek WMA",
+      "wmaKey": "galla creek",
+      "units": 1,
+      "avgPercent": 75,
+      "maxPercent": 75
+    },
+    {
       "wma": "George H. Dunklin Jr. Bayou Meto WMA",
       "wmaKey": "bayou meto",
       "units": 22,
       "avgPercent": 75,
-      "maxPercent": 100
-    },
-    {
-      "wma": "Dave Donaldson Black River WMA",
-      "wmaKey": "black river",
-      "units": 15,
-      "avgPercent": 72,
       "maxPercent": 100
     },
     {
@@ -2458,18 +2465,18 @@
       "maxPercent": 90
     },
     {
+      "wma": "Ed Gordon Point Remove WMA",
+      "wmaKey": "point remove",
+      "units": 23,
+      "avgPercent": 67,
+      "maxPercent": 100
+    },
+    {
       "wma": "Freddie Black Choctaw Island WMA",
       "wmaKey": "choctaw island",
       "units": 7,
       "avgPercent": 63,
       "maxPercent": 95
-    },
-    {
-      "wma": "Ed Gordon Point Remove WMA",
-      "wmaKey": "point remove",
-      "units": 23,
-      "avgPercent": 56,
-      "maxPercent": 100
     },
     {
       "wma": "Sheffield Nelson Dagmar WMA",
@@ -2484,13 +2491,6 @@
       "units": 11,
       "avgPercent": 53,
       "maxPercent": 100
-    },
-    {
-      "wma": "Galla Creek WMA",
-      "wmaKey": "galla creek",
-      "units": 1,
-      "avgPercent": 50,
-      "maxPercent": 50
     },
     {
       "wma": "Prairie Bayou WMA",
@@ -2521,24 +2521,31 @@
       "maxPercent": 100
     },
     {
-      "wma": "Earl Buss Bayou DeView WMA",
-      "wmaKey": "bayou deview",
-      "units": 2,
-      "avgPercent": 20,
-      "maxPercent": 30
-    },
-    {
       "wma": "Cypress Bayou WMA",
       "wmaKey": "cypress bayou",
       "units": 12,
-      "avgPercent": 12,
-      "maxPercent": 50
+      "avgPercent": 16,
+      "maxPercent": 85
     },
     {
       "wma": "Sulphur River WMA",
       "wmaKey": "sulphur river",
       "units": 1,
       "avgPercent": 10,
+      "maxPercent": 10
+    },
+    {
+      "wma": "Earl Buss Bayou DeView WMA",
+      "wmaKey": "bayou deview",
+      "units": 2,
+      "avgPercent": 10,
+      "maxPercent": 10
+    },
+    {
+      "wma": "Dr. Lester Sitzes, III Bois D' Arc WMA",
+      "wmaKey": "dr. lester sitzes, iii bois d' arc",
+      "units": 2,
+      "avgPercent": 8,
       "maxPercent": 10
     },
     {
@@ -2566,13 +2573,6 @@
       "wma": "Cut‐Off Creek WMA",
       "wmaKey": "cut‐off creek",
       "units": 1,
-      "avgPercent": 0,
-      "maxPercent": 0
-    },
-    {
-      "wma": "Dr. Lester Sitzes, III Bois D' Arc WMA",
-      "wmaKey": "dr. lester sitzes, iii bois d' arc",
-      "units": 2,
       "avgPercent": 0,
       "maxPercent": 0
     },
