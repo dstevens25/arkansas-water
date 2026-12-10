@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-09T18:40:50.325Z",
+  "fetched": "2026-12-10T09:18:14.406Z",
   "source": "https://www.agfc.com/hunting/waterfowl/",
   "units": [
     {
@@ -517,8 +517,8 @@
       "unit": "1",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "70% flooded",
-      "percent": 70,
+      "statusText": "85% flooded",
+      "percent": 85,
       "waterSource": "Surface water",
       "plannedOperation": "10/05/2026",
       "wmaDisplay": "Freddie Black Choctaw Island WMA"
@@ -529,8 +529,8 @@
       "unit": "2",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "80% flooded and actively pumping",
-      "percent": 80,
+      "statusText": "100% flooded",
+      "percent": 100,
       "waterSource": "Surface water",
       "plannedOperation": "10/05/2026",
       "wmaDisplay": "Freddie Black Choctaw Island WMA"
@@ -541,8 +541,8 @@
       "unit": "3",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "65% flooded",
-      "percent": 65,
+      "statusText": "85% flooded",
+      "percent": 85,
       "waterSource": "Surface water",
       "plannedOperation": "10/05/2026",
       "wmaDisplay": "Freddie Black Choctaw Island WMA"
@@ -553,8 +553,8 @@
       "unit": "4",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "90% flooded",
-      "percent": 90,
+      "statusText": "100% flooded",
+      "percent": 100,
       "waterSource": "Surface water",
       "plannedOperation": "10/05/2026",
       "wmaDisplay": "Freddie Black Choctaw Island WMA"
@@ -565,8 +565,8 @@
       "unit": "5",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "95% flooded No surface water to pump as of 11/12/26",
-      "percent": 95,
+      "statusText": "100% flooded",
+      "percent": 100,
       "waterSource": "Surface water",
       "plannedOperation": "10/05/2026",
       "wmaDisplay": "Freddie Black Choctaw Island WMA"
@@ -577,8 +577,8 @@
       "unit": "6",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "15% flooded No surface water to pump as of 11/12/26",
-      "percent": 15,
+      "statusText": "70% flooded Actively Pumping",
+      "percent": 70,
       "waterSource": "Surface water",
       "plannedOperation": "10/05/2026",
       "wmaDisplay": "Freddie Black Choctaw Island WMA"
@@ -589,8 +589,8 @@
       "unit": "7",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "25% flooded No surface water to pump as of 11/12/26",
-      "percent": 25,
+      "statusText": "65% flooded",
+      "percent": 65,
       "waterSource": "Surface water",
       "plannedOperation": "10/05/2026",
       "wmaDisplay": "Freddie Black Choctaw Island WMA"
@@ -1069,8 +1069,8 @@
       "unit": "Conway George Unit B",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "95% flooded",
-      "percent": 95,
+      "statusText": "100% flooded",
+      "percent": 100,
       "waterSource": "Rainfall",
       "plannedOperation": "10/05/2026",
       "wmaDisplay": "Sheffield Nelson Dagmar WMA"
@@ -1107,8 +1107,8 @@
       "unit": "Dark Corner 2",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "85% flooded and actively pumping",
-      "percent": 85,
+      "statusText": "90% flooded and actively pumping",
+      "percent": 90,
       "waterSource": "Groundwater",
       "plannedOperation": "10/05/2026",
       "comments": "Install Boards 10/5/26 to attempt to catch rainwater if none available pump starting 11/30/26",
@@ -2022,7 +2022,8 @@
       "wmaKey": "bayou meto",
       "unit": "Beaver Dam Slough GTR",
       "type": "gtr",
-      "statusText": "",
+      "statusText": "About 5% flooded",
+      "percent": 5,
       "plannedOperation": "Managed with Cannon Brake",
       "wmaDisplay": "George H. Dunklin Jr. Bayou Meto WMA"
     },
@@ -2031,7 +2032,7 @@
       "wmaKey": "bayou meto",
       "unit": "Buckingham Flats GTR",
       "type": "gtr",
-      "statusText": "Actively pumping about 25 ac of huntable water",
+      "statusText": "Actively pumping about 170 ac of huntable water",
       "plannedOperation": "Week of Nov. 9th",
       "gaugeLink": "Gauge Link",
       "wmaDisplay": "George H. Dunklin Jr. Bayou Meto WMA"
@@ -2041,8 +2042,8 @@
       "wmaKey": "bayou meto",
       "unit": "Government Cypress GTR",
       "type": "gtr",
-      "statusText": "The water control structures are closed and the unit is 0% flooded.",
-      "percent": 0,
+      "statusText": "The water control structures are closed and the unit is  about 5% flooded.",
+      "percent": 5,
       "plannedOperation": "Week of Nov. 9th, based on Lower Vallier water level",
       "gaugeLink": "Gauge Link",
       "wmaDisplay": "George H. Dunklin Jr. Bayou Meto WMA"
@@ -2063,8 +2064,8 @@
       "wmaKey": "bayou meto",
       "unit": "Lower Vallier GTR",
       "type": "gtr",
-      "statusText": "The water control structures are closed and the unit is 0% flooded.",
-      "percent": 0,
+      "statusText": "The water control structures are closed and the unit is about 5% flooded.",
+      "percent": 5,
       "plannedOperation": "Week of Nov. 9th",
       "gaugeLink": "Gauge Link",
       "wmaDisplay": "George H. Dunklin Jr. Bayou Meto WMA"
@@ -2085,8 +2086,8 @@
       "wmaKey": "bayou meto",
       "unit": "Walter Will Bryant ‐ Cannon Brake GTR",
       "type": "gtr",
-      "statusText": "The water control structures are closed and the unit is 0% flooded.",
-      "percent": 0,
+      "statusText": "The water control structures are closed and the unit is about 5% flooded.",
+      "percent": 5,
       "plannedOperation": "Week of Nov. 9th, variable based on flowage easements",
       "gaugeLink": "Gauge Link",
       "wmaDisplay": "George H. Dunklin Jr. Bayou Meto WMA"
@@ -2437,6 +2438,13 @@
       "maxPercent": 90
     },
     {
+      "wma": "Freddie Black Choctaw Island WMA",
+      "wmaKey": "choctaw island",
+      "units": 7,
+      "avgPercent": 86,
+      "maxPercent": 100
+    },
+    {
       "wma": "Dave Donaldson Black River WMA",
       "wmaKey": "black river",
       "units": 15,
@@ -2453,8 +2461,8 @@
     {
       "wma": "George H. Dunklin Jr. Bayou Meto WMA",
       "wmaKey": "bayou meto",
-      "units": 22,
-      "avgPercent": 75,
+      "units": 23,
+      "avgPercent": 72,
       "maxPercent": 100
     },
     {
@@ -2472,17 +2480,10 @@
       "maxPercent": 100
     },
     {
-      "wma": "Freddie Black Choctaw Island WMA",
-      "wmaKey": "choctaw island",
-      "units": 7,
-      "avgPercent": 63,
-      "maxPercent": 95
-    },
-    {
       "wma": "Sheffield Nelson Dagmar WMA",
       "wmaKey": "dagmar",
       "units": 9,
-      "avgPercent": 53,
+      "avgPercent": 54,
       "maxPercent": 100
     },
     {
