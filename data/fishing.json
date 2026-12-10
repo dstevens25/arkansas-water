@@ -1,6 +1,6 @@
 {
   "source": "https://www.agfc.com/news/arkansas-wildlife-weekly-fishing-report-321/",
-  "fetched": "2026-12-10T09:18:14.183Z",
+  "fetched": "2026-12-10T20:33:36.384Z",
   "waters": [
     {
       "region": "Central Arkansas",
@@ -526,13 +526,13 @@
     },
     {
       "region": "East Arkansas",
-      "water": "Recent News",
+      "water": "AGFC Conservation Scholarship Applications Available until Dec. 31",
       "updated": null,
       "daysOld": null,
       "stale": false,
       "referenceOnly": false,
       "species": [],
-      "summary": "Pick Up Christmas Gifts and Conservation Message at an AGFC Nature Center Dec. 9, 2026"
+      "summary": "Dec. 10, 2026 Pick Up Christmas Gifts and Conservation Message at an AGFC Nature Center Dec. 9, 2026"
     }
   ],
   "kind": "fishing"

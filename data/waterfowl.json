@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-10T09:18:14.406Z",
+  "fetched": "2026-12-10T20:33:36.649Z",
   "source": "https://www.agfc.com/hunting/waterfowl/",
   "units": [
     {
@@ -70,8 +70,8 @@
       "unit": "2",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "20% flooded and actively pumping",
-      "percent": 20,
+      "statusText": "60% flooded",
+      "percent": 60,
       "waterSource": "Surface Water",
       "plannedOperation": "10/05/2026",
       "wmaDisplay": "Cypress Bayou WMA"
@@ -94,8 +94,8 @@
       "unit": "4",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "40% flooded and actively pumping",
-      "percent": 40,
+      "statusText": "60% flooded and actively pumping",
+      "percent": 60,
       "waterSource": "Surface Water",
       "plannedOperation": "10/05/2026",
       "wmaDisplay": "Cypress Bayou WMA"
@@ -697,8 +697,8 @@
       "unit": "10",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "20% and actively pumping",
-      "percent": 20,
+      "statusText": "90% flooded",
+      "percent": 90,
       "waterSource": "Surface Water",
       "plannedOperation": "10/05/2026",
       "wmaDisplay": "Frog Bayou WMA"
@@ -1019,8 +1019,8 @@
       "unit": "2",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "20% flooded and Actively pumping with small well",
-      "percent": 20,
+      "statusText": "60% flooded and Actively pumping with small well",
+      "percent": 60,
       "waterSource": "Rainfall",
       "plannedOperation": "10/05/2026",
       "comments": "Attempting to pump this unit",
@@ -1278,8 +1278,8 @@
       "type": "moist-soil",
       "section": "Moist-soil Units / Waterfowl Rest Areas (Closed to Hunting)",
       "huntingOpen": false,
-      "statusText": "0% Palarm Creek level too low to pump as of 12/3/26",
-      "percent": 0,
+      "statusText": "10% flooded",
+      "percent": 10,
       "waterSource": "Surface Water",
       "plannedOperation": "10/26/2026",
       "wmaDisplay": "Bell Slough WMA"
@@ -1291,8 +1291,8 @@
       "type": "moist-soil",
       "section": "Moist-soil Units / Waterfowl Rest Areas (Closed to Hunting)",
       "huntingOpen": false,
-      "statusText": "20% Palarm Creek level too low to pump as of 12/3/26",
-      "percent": 20,
+      "statusText": "Fully flooded",
+      "percent": 100,
       "waterSource": "Surface Water",
       "plannedOperation": "10/26/2026",
       "wmaDisplay": "Bell Slough WMA"
@@ -1797,7 +1797,8 @@
       "type": "moist-soil",
       "section": "Moist-soil Units / Waterfowl Rest Areas (Closed to Hunting)",
       "huntingOpen": false,
-      "statusText": "No surface water available as of 10/12/26",
+      "statusText": "80% flooded due to local rainfall.",
+      "percent": 80,
       "waterSource": "Surface Water",
       "plannedOperation": "10/13/2026",
       "comments": "Stagger flood throughout the season",
@@ -1810,10 +1811,11 @@
       "type": "moist-soil",
       "section": "Moist-soil Units / Waterfowl Rest Areas (Closed to Hunting)",
       "huntingOpen": false,
-      "statusText": "No surface water available as of 10/12/26",
+      "statusText": "20% flooded due to local rainfall.",
+      "percent": 20,
       "waterSource": "Surface Water",
       "plannedOperation": "10/13/2026",
-      "comments": "Stagger flood throughout the season",
+      "comments": "Stagger flood throughout the season. Currently pumping unit from tailwater ditch.",
       "wmaDisplay": "Holland Bottoms WMA"
     },
     {
@@ -1823,7 +1825,7 @@
       "type": "moist-soil",
       "section": "Moist-soil Units / Waterfowl Rest Areas (Closed to Hunting)",
       "huntingOpen": false,
-      "statusText": "River level too low to pump as of 12/3/26",
+      "statusText": "River level too low to pump as of 12/9/26",
       "waterSource": "Surface Water",
       "plannedOperation": "10/14/2026",
       "comments": "Relift can only be operated when Cache River at Cotton Plant is above 7.5'",
@@ -1836,7 +1838,7 @@
       "type": "moist-soil",
       "section": "Moist-soil Units / Waterfowl Rest Areas (Closed to Hunting)",
       "huntingOpen": false,
-      "statusText": "River level too low to pump as of 12/3/26",
+      "statusText": "River level too low to pump as of 12/9/26",
       "waterSource": "Surface Water",
       "plannedOperation": "10/14/2026",
       "comments": "Relift can only be operated when Cache River at Cotton Plant is above 7.5'",
@@ -1849,7 +1851,7 @@
       "type": "moist-soil",
       "section": "Moist-soil Units / Waterfowl Rest Areas (Closed to Hunting)",
       "huntingOpen": false,
-      "statusText": "River level too low to pump as of 12/3/26",
+      "statusText": "River level too low to pump as of 12/9/26",
       "waterSource": "Surface Water",
       "plannedOperation": "10/14/2026",
       "comments": "Relift can only be operated when Cache River at Cotton Plant is above 7.5'",
@@ -1862,7 +1864,7 @@
       "type": "moist-soil",
       "section": "Moist-soil Units / Waterfowl Rest Areas (Closed to Hunting)",
       "huntingOpen": false,
-      "statusText": "River level too low to pump as of 12/3/26",
+      "statusText": "River level too low to pump as of 12/9/26",
       "waterSource": "Surface Water",
       "plannedOperation": "10/14/2026",
       "comments": "Relift can only be operated when Cache River at Cotton Plant is above 7.5'",
@@ -2286,7 +2288,8 @@
       "wmaKey": "hurricane lake",
       "unit": "North GTR",
       "type": "gtr",
-      "statusText": "",
+      "statusText": "All water control structures are closed in the North GTR and the unit is 0% flooded.",
+      "percent": 0,
       "plannedOperation": "Dec. 11",
       "gaugeLink": "Gauge Link",
       "wmaDisplay": "Henry Gray Hurricane Lake WMA"
@@ -2466,6 +2469,13 @@
       "maxPercent": 100
     },
     {
+      "wma": "Prairie Bayou WMA",
+      "wmaKey": "prairie bayou",
+      "units": 2,
+      "avgPercent": 70,
+      "maxPercent": 80
+    },
+    {
       "wma": "Shirey Bay Rainey Brake WMA",
       "wmaKey": "shirey bay",
       "units": 4,
@@ -2494,8 +2504,15 @@
       "maxPercent": 100
     },
     {
-      "wma": "Prairie Bayou WMA",
-      "wmaKey": "prairie bayou",
+      "wma": "Frog Bayou WMA",
+      "wmaKey": "frog bayou",
+      "units": 21,
+      "avgPercent": 50,
+      "maxPercent": 100
+    },
+    {
+      "wma": "Holland Bottoms WMA",
+      "wmaKey": "holland bottoms",
       "units": 2,
       "avgPercent": 50,
       "maxPercent": 80
@@ -2508,13 +2525,6 @@
       "maxPercent": 95
     },
     {
-      "wma": "Frog Bayou WMA",
-      "wmaKey": "frog bayou",
-      "units": 21,
-      "avgPercent": 46,
-      "maxPercent": 100
-    },
-    {
       "wma": "Petit Jean River WMA",
       "wmaKey": "petit jean",
       "units": 8,
@@ -2522,10 +2532,17 @@
       "maxPercent": 100
     },
     {
+      "wma": "Bell Slough WMA",
+      "wmaKey": "bell slough",
+      "units": 3,
+      "avgPercent": 37,
+      "maxPercent": 100
+    },
+    {
       "wma": "Cypress Bayou WMA",
       "wmaKey": "cypress bayou",
       "units": 12,
-      "avgPercent": 16,
+      "avgPercent": 21,
       "maxPercent": 85
     },
     {
@@ -2548,13 +2565,6 @@
       "units": 2,
       "avgPercent": 8,
       "maxPercent": 10
-    },
-    {
-      "wma": "Bell Slough WMA",
-      "wmaKey": "bell slough",
-      "units": 3,
-      "avgPercent": 7,
-      "maxPercent": 20
     },
     {
       "wma": "Dr. Lester Sitzes III Bois D'Arc WMA",
@@ -2580,6 +2590,13 @@
     {
       "wma": "Harris Brake WMA",
       "wmaKey": "harris brake",
+      "units": 1,
+      "avgPercent": 0,
+      "maxPercent": 0
+    },
+    {
+      "wma": "Henry Gray Hurricane Lake WMA",
+      "wmaKey": "hurricane lake",
       "units": 1,
       "avgPercent": 0,
       "maxPercent": 0
