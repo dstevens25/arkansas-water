@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-10T20:33:36.649Z",
+  "fetched": "2026-12-11T08:56:14.630Z",
   "source": "https://www.agfc.com/hunting/waterfowl/",
   "units": [
     {
@@ -94,8 +94,8 @@
       "unit": "4",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "60% flooded and actively pumping",
-      "percent": 60,
+      "statusText": "70% flooded and actively pumping",
+      "percent": 70,
       "waterSource": "Surface Water",
       "plannedOperation": "10/05/2026",
       "wmaDisplay": "Cypress Bayou WMA"
@@ -1156,8 +1156,8 @@
       "unit": "B",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "60% flooded. Actively pumping. (holes B9, B12, B16, B17, B18, B20, B21, B22, B23, B24, B26 are ready to hunt)",
-      "percent": 60,
+      "statusText": "70% flooded. Actively pumping. (holes B9, B12, B13, B14, B16, B17, B18, B19, B20, B21, B22, B23, B24, B25, B26 are ready to hunt)",
+      "percent": 70,
       "waterSource": "Surface Water",
       "plannedOperation": "10/19/2026",
       "wmaDisplay": "Steve N. Wilson Raft Creek Bottoms WMA"
@@ -1168,8 +1168,8 @@
       "unit": "C",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "80% flooded. Actively pumping. (holes C27, C28, C29, C31, C32, C33, C34 ready to hunt)",
-      "percent": 80,
+      "statusText": "90% flooded. Actively pumping. (holes C27, C28, C29, C31, C32, C33, C34 ready to hunt)",
+      "percent": 90,
       "waterSource": "Surface Water",
       "plannedOperation": "10/19/2026",
       "wmaDisplay": "Steve N. Wilson Raft Creek Bottoms WMA"
@@ -1180,8 +1180,8 @@
       "unit": "D",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "95% flooded. (holes D35, D36 ready to hunt)",
-      "percent": 95,
+      "statusText": "100% flooded. (holes D35, D36 ready to hunt)",
+      "percent": 100,
       "waterSource": "Surface Water",
       "plannedOperation": "10/12/2026",
       "wmaDisplay": "Steve N. Wilson Raft Creek Bottoms WMA"
@@ -1253,8 +1253,8 @@
       "unit": "Magellan",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "50% flooded. Gearhead is repaired and pumping is initiated on 12/1/26",
-      "percent": 50,
+      "statusText": "70% flooded. Actively pumping. (Ready to hunt)",
+      "percent": 70,
       "waterSource": "Surface Water",
       "plannedOperation": "10/26/2026",
       "wmaDisplay": "Steve N. Wilson Raft Creek Bottoms WMA"
@@ -1538,8 +1538,8 @@
       "type": "moist-soil",
       "section": "Moist-soil Units / Waterfowl Rest Areas (Closed to Hunting)",
       "huntingOpen": false,
-      "statusText": "70% flooded (flooding with one relift, water levels may fluctuate due to flooding other units)",
-      "percent": 70,
+      "statusText": "80% flooded (flooding with one relift, water levels may fluctuate due to flooding other units)",
+      "percent": 80,
       "waterSource": "Surface Water",
       "plannedOperation": "10/05/2026",
       "comments": "Millet was flown on twice during the summer months but had limited success due to severe drought conditions",
@@ -1590,7 +1590,8 @@
       "type": "moist-soil",
       "section": "Moist-soil Units / Waterfowl Rest Areas (Closed to Hunting)",
       "huntingOpen": false,
-      "statusText": "Actively flooding while not lowering levels in unit 1",
+      "statusText": "20% flooded and Actively flooding while not lowering levels in unit 1",
+      "percent": 20,
       "waterSource": "Surface Water",
       "plannedOperation": "10/05/2026",
       "wmaDisplay": "George H. Dunklin Jr. Bayou Meto WMA"
@@ -1797,7 +1798,7 @@
       "type": "moist-soil",
       "section": "Moist-soil Units / Waterfowl Rest Areas (Closed to Hunting)",
       "huntingOpen": false,
-      "statusText": "80% flooded due to local rainfall.",
+      "statusText": "80% flooded",
       "percent": 80,
       "waterSource": "Surface Water",
       "plannedOperation": "10/13/2026",
@@ -1811,7 +1812,7 @@
       "type": "moist-soil",
       "section": "Moist-soil Units / Waterfowl Rest Areas (Closed to Hunting)",
       "huntingOpen": false,
-      "statusText": "20% flooded due to local rainfall.",
+      "statusText": "20% flooded",
       "percent": 20,
       "waterSource": "Surface Water",
       "plannedOperation": "10/13/2026",
@@ -2464,8 +2465,8 @@
     {
       "wma": "George H. Dunklin Jr. Bayou Meto WMA",
       "wmaKey": "bayou meto",
-      "units": 23,
-      "avgPercent": 72,
+      "units": 24,
+      "avgPercent": 71,
       "maxPercent": 100
     },
     {
@@ -2490,17 +2491,17 @@
       "maxPercent": 100
     },
     {
+      "wma": "Steve N. Wilson Raft Creek Bottoms WMA",
+      "wmaKey": "raft creek",
+      "units": 11,
+      "avgPercent": 57,
+      "maxPercent": 100
+    },
+    {
       "wma": "Sheffield Nelson Dagmar WMA",
       "wmaKey": "dagmar",
       "units": 9,
       "avgPercent": 54,
-      "maxPercent": 100
-    },
-    {
-      "wma": "Steve N. Wilson Raft Creek Bottoms WMA",
-      "wmaKey": "raft creek",
-      "units": 11,
-      "avgPercent": 53,
       "maxPercent": 100
     },
     {
@@ -2542,7 +2543,7 @@
       "wma": "Cypress Bayou WMA",
       "wmaKey": "cypress bayou",
       "units": 12,
-      "avgPercent": 21,
+      "avgPercent": 22,
       "maxPercent": 85
     },
     {
