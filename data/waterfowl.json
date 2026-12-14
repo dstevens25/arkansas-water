@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-13T19:42:45.539Z",
+  "fetched": "2026-12-14T21:57:32.031Z",
   "source": "https://www.agfc.com/hunting/waterfowl/",
   "units": [
     {
@@ -70,7 +70,7 @@
       "unit": "2",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "60% flooded",
+      "statusText": "60% flooded. Actively pumping",
       "percent": 60,
       "waterSource": "Surface Water",
       "plannedOperation": "10/05/2026",
@@ -94,7 +94,7 @@
       "unit": "4",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "70% flooded and actively pumping",
+      "statusText": "70% flooded",
       "percent": 70,
       "waterSource": "Surface Water",
       "plannedOperation": "10/05/2026",
@@ -106,8 +106,8 @@
       "unit": "5",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "0% flooded",
-      "percent": 0,
+      "statusText": "10% flooded. Actively pumping.",
+      "percent": 10,
       "waterSource": "Surface Water",
       "plannedOperation": "10/05/2026",
       "wmaDisplay": "Cypress Bayou WMA"
@@ -167,8 +167,8 @@
       "unit": "10",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "0% flooded. GTR flooding to begin 11/9/26",
-      "percent": 0,
+      "statusText": "50% flooded. GTR flooding to begin 11/9/26",
+      "percent": 50,
       "waterSource": "Rainfall",
       "plannedOperation": "TBD",
       "comments": "Floods with GTR",
@@ -709,8 +709,8 @@
       "unit": "11",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "0%",
-      "percent": 0,
+      "statusText": "40% and actively pumping",
+      "percent": 40,
       "waterSource": "Surface Water",
       "plannedOperation": "10/05/2026",
       "wmaDisplay": "Frog Bayou WMA"
@@ -733,8 +733,8 @@
       "unit": "13",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "20% flooded",
-      "percent": 20,
+      "statusText": "40% flooded",
+      "percent": 40,
       "waterSource": "Surface Water",
       "plannedOperation": "10/05/2026",
       "wmaDisplay": "Frog Bayou WMA"
@@ -769,8 +769,8 @@
       "unit": "Youth Unit (Draw) 18",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "10% and actively pumping when water is available",
-      "percent": 10,
+      "statusText": "40% and actively pumping when water is available",
+      "percent": 40,
       "waterSource": "Surface Water",
       "plannedOperation": "10/05/2026",
       "wmaDisplay": "Frog Bayou WMA"
@@ -1144,8 +1144,8 @@
       "unit": "A",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "95% flooded. Actively pumping. (holes A1, A4, A5, A6, A7 are ready to hunt)",
-      "percent": 95,
+      "statusText": "100% flooded. (holes A1, A4, A5, A6, A7 are ready to hunt)",
+      "percent": 100,
       "waterSource": "Surface Water",
       "plannedOperation": "10/19/2026",
       "wmaDisplay": "Steve N. Wilson Raft Creek Bottoms WMA"
@@ -1156,8 +1156,8 @@
       "unit": "B",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "70% flooded. Actively pumping. (holes B9, B12, B13, B14, B16, B17, B18, B19, B20, B21, B22, B23, B24, B25, B26 are ready to hunt)",
-      "percent": 70,
+      "statusText": "90% flooded. Actively pumping. (holes B9, B12, B13, B14, B16, B17, B18, B19, B20, B21, B22, B23, B24, B25, B26 are ready to hunt)",
+      "percent": 90,
       "waterSource": "Surface Water",
       "plannedOperation": "10/19/2026",
       "wmaDisplay": "Steve N. Wilson Raft Creek Bottoms WMA"
@@ -1168,8 +1168,8 @@
       "unit": "C",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "90% flooded. Actively pumping. (holes C27, C28, C29, C31, C32, C33, C34 ready to hunt)",
-      "percent": 90,
+      "statusText": "100% flooded. (holes C27, C28, C29, C31, C32, C33, C34 ready to hunt)",
+      "percent": 100,
       "waterSource": "Surface Water",
       "plannedOperation": "10/19/2026",
       "wmaDisplay": "Steve N. Wilson Raft Creek Bottoms WMA"
@@ -1253,8 +1253,8 @@
       "unit": "Magellan",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "70% flooded. Actively pumping. (Ready to hunt)",
-      "percent": 70,
+      "statusText": "90% flooded. (Ready to hunt)",
+      "percent": 90,
       "waterSource": "Surface Water",
       "plannedOperation": "10/26/2026",
       "wmaDisplay": "Steve N. Wilson Raft Creek Bottoms WMA"
@@ -1916,8 +1916,8 @@
       "type": "moist-soil",
       "section": "Moist-soil Units / Waterfowl Rest Areas (Closed to Hunting)",
       "huntingOpen": false,
-      "statusText": "50%",
-      "percent": 50,
+      "statusText": "60%",
+      "percent": 60,
       "waterSource": "Surface Water",
       "plannedOperation": "10/14/2026",
       "wmaDisplay": "Shirey Bay Rainey Brake WMA"
@@ -1929,7 +1929,8 @@
       "type": "moist-soil",
       "section": "Moist-soil Units / Waterfowl Rest Areas (Closed to Hunting)",
       "huntingOpen": false,
-      "statusText": "Lake Charles water levels too low to allow releases",
+      "statusText": "10%",
+      "percent": 10,
       "waterSource": "Surface Water",
       "plannedOperation": "10/14/2026",
       "wmaDisplay": "Shirey Bay Rainey Brake WMA"
@@ -1941,7 +1942,8 @@
       "type": "moist-soil",
       "section": "Moist-soil Units / Waterfowl Rest Areas (Closed to Hunting)",
       "huntingOpen": false,
-      "statusText": "Lake Charles water levels too low to allow releases",
+      "statusText": "20%",
+      "percent": 20,
       "waterSource": "Surface Water",
       "plannedOperation": "10/14/2026",
       "wmaDisplay": "Shirey Bay Rainey Brake WMA"
@@ -1953,8 +1955,8 @@
       "type": "moist-soil",
       "section": "Moist-soil Units / Waterfowl Rest Areas (Closed to Hunting)",
       "huntingOpen": false,
-      "statusText": "50%",
-      "percent": 50,
+      "statusText": "100%",
+      "percent": 100,
       "waterSource": "Surface Water",
       "plannedOperation": "10/14/2026",
       "wmaDisplay": "Shirey Bay Rainey Brake WMA"
@@ -1979,8 +1981,8 @@
       "type": "moist-soil",
       "section": "Moist-soil Units / Waterfowl Rest Areas (Closed to Hunting)",
       "huntingOpen": false,
-      "statusText": "90% flooded",
-      "percent": 90,
+      "statusText": "100% flooded",
+      "percent": 100,
       "waterSource": "Surface Water",
       "plannedOperation": "10/16/2026",
       "wmaDisplay": "Shirey Bay Rainey Brake WMA"
@@ -1992,8 +1994,8 @@
       "type": "moist-soil",
       "section": "Moist-soil Units / Waterfowl Rest Areas (Closed to Hunting)",
       "huntingOpen": false,
-      "statusText": "90% flooded",
-      "percent": 90,
+      "statusText": "100% flooded",
+      "percent": 100,
       "waterSource": "Surface Water",
       "plannedOperation": "10/14/2026",
       "wmaDisplay": "Shirey Bay Rainey Brake WMA"
@@ -2393,7 +2395,8 @@
       "wmaKey": "shirey bay",
       "unit": "Adams Brake GTR",
       "type": "gtr",
-      "statusText": "Water from Lake Charles provides water supply for all three of these GTRs. Currently Lake Charles water level is 4 ft below normal. It is unlikely that any water will be available for release for the 2026-2027 season. Structures are closed to catch rainfall/runoff.",
+      "statusText": "Water from Lake Charles provides water supply for all three of these GTRs. Currently Lake Charles water level is 4 ft below normal. It is unlikely that any water will be available for release for the 2026-2027 season. Structures are closed to catch rainfall/runoff. Rainey Brake GTR is currently 20%  flooded. Adam's Brake and Eagle Pond GTR's have minimal water in the drainages.",
+      "percent": 20,
       "plannedOperation": "Week of Nov. 9th",
       "gaugeLink": "Gauge Link",
       "wmaDisplay": "Shirey Bay Rainey Brake WMA"
@@ -2477,13 +2480,6 @@
       "maxPercent": 80
     },
     {
-      "wma": "Shirey Bay Rainey Brake WMA",
-      "wmaKey": "shirey bay",
-      "units": 4,
-      "avgPercent": 70,
-      "maxPercent": 90
-    },
-    {
       "wma": "Ed Gordon Point Remove WMA",
       "wmaKey": "point remove",
       "units": 23,
@@ -2494,7 +2490,21 @@
       "wma": "Steve N. Wilson Raft Creek Bottoms WMA",
       "wmaKey": "raft creek",
       "units": 11,
-      "avgPercent": 57,
+      "avgPercent": 62,
+      "maxPercent": 100
+    },
+    {
+      "wma": "Shirey Bay Rainey Brake WMA",
+      "wmaKey": "shirey bay",
+      "units": 7,
+      "avgPercent": 59,
+      "maxPercent": 100
+    },
+    {
+      "wma": "Frog Bayou WMA",
+      "wmaKey": "frog bayou",
+      "units": 21,
+      "avgPercent": 54,
       "maxPercent": 100
     },
     {
@@ -2502,13 +2512,6 @@
       "wmaKey": "dagmar",
       "units": 9,
       "avgPercent": 54,
-      "maxPercent": 100
-    },
-    {
-      "wma": "Frog Bayou WMA",
-      "wmaKey": "frog bayou",
-      "units": 21,
-      "avgPercent": 50,
       "maxPercent": 100
     },
     {
@@ -2543,7 +2546,7 @@
       "wma": "Cypress Bayou WMA",
       "wmaKey": "cypress bayou",
       "units": 12,
-      "avgPercent": 22,
+      "avgPercent": 27,
       "maxPercent": 85
     },
     {
