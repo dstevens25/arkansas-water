@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-14T21:57:32.031Z",
+  "fetched": "2026-12-16T00:54:50.217Z",
   "source": "https://www.agfc.com/hunting/waterfowl/",
   "units": [
     {
@@ -70,7 +70,7 @@
       "unit": "2",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "60% flooded. Actively pumping",
+      "statusText": "60% flooded.",
       "percent": 60,
       "waterSource": "Surface Water",
       "plannedOperation": "10/05/2026",
@@ -82,8 +82,8 @@
       "unit": "3",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "0% flooded",
-      "percent": 0,
+      "statusText": "10% flooded",
+      "percent": 10,
       "waterSource": "Surface Water",
       "plannedOperation": "10/05/2026",
       "wmaDisplay": "Cypress Bayou WMA"
@@ -106,8 +106,8 @@
       "unit": "5",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "10% flooded. Actively pumping.",
-      "percent": 10,
+      "statusText": "20% flooded. Actively pumping.",
+      "percent": 20,
       "waterSource": "Surface Water",
       "plannedOperation": "10/05/2026",
       "wmaDisplay": "Cypress Bayou WMA"
@@ -709,8 +709,8 @@
       "unit": "11",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "40% and actively pumping",
-      "percent": 40,
+      "statusText": "90% flooded",
+      "percent": 90,
       "waterSource": "Surface Water",
       "plannedOperation": "10/05/2026",
       "wmaDisplay": "Frog Bayou WMA"
@@ -721,7 +721,7 @@
       "unit": "12",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "0%",
+      "statusText": "0% and actively pumping",
       "percent": 0,
       "waterSource": "Surface Water",
       "plannedOperation": "10/05/2026",
@@ -769,8 +769,8 @@
       "unit": "Youth Unit (Draw) 18",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "40% and actively pumping when water is available",
-      "percent": 40,
+      "statusText": "30% and actively pumping when water is available",
+      "percent": 30,
       "waterSource": "Surface Water",
       "plannedOperation": "10/05/2026",
       "wmaDisplay": "Frog Bayou WMA"
@@ -995,8 +995,8 @@
       "unit": "Sorehead",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "10% flooded",
-      "percent": 10,
+      "statusText": "15% flooded",
+      "percent": 15,
       "waterSource": "Surface Water",
       "plannedOperation": "10/19/2026",
       "wmaDisplay": "Petit Jean River WMA"
@@ -1007,8 +1007,8 @@
       "unit": "1",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "80% flooded",
-      "percent": 80,
+      "statusText": "95% flooded",
+      "percent": 95,
       "waterSource": "Groundwater",
       "plannedOperation": "09/01/2026",
       "wmaDisplay": "Prairie Bayou WMA"
@@ -1019,8 +1019,8 @@
       "unit": "2",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "60% flooded and Actively pumping with small well",
-      "percent": 60,
+      "statusText": "80% flooded",
+      "percent": 80,
       "waterSource": "Rainfall",
       "plannedOperation": "10/05/2026",
       "comments": "Attempting to pump this unit",
@@ -1265,7 +1265,7 @@
       "unit": "Youth",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "100% flooded. (Ready to hunt). Pumping initiated on 11/5/26",
+      "statusText": "100% flooded. (Ready to hunt).",
       "percent": 100,
       "waterSource": "Surface Water",
       "plannedOperation": "10/26/2026",
@@ -1826,7 +1826,7 @@
       "type": "moist-soil",
       "section": "Moist-soil Units / Waterfowl Rest Areas (Closed to Hunting)",
       "huntingOpen": false,
-      "statusText": "River level too low to pump as of 12/9/26",
+      "statusText": "Actively pumping",
       "waterSource": "Surface Water",
       "plannedOperation": "10/14/2026",
       "comments": "Relift can only be operated when Cache River at Cotton Plant is above 7.5'",
@@ -1839,7 +1839,7 @@
       "type": "moist-soil",
       "section": "Moist-soil Units / Waterfowl Rest Areas (Closed to Hunting)",
       "huntingOpen": false,
-      "statusText": "River level too low to pump as of 12/9/26",
+      "statusText": "",
       "waterSource": "Surface Water",
       "plannedOperation": "10/14/2026",
       "comments": "Relift can only be operated when Cache River at Cotton Plant is above 7.5'",
@@ -1852,7 +1852,7 @@
       "type": "moist-soil",
       "section": "Moist-soil Units / Waterfowl Rest Areas (Closed to Hunting)",
       "huntingOpen": false,
-      "statusText": "River level too low to pump as of 12/9/26",
+      "statusText": "",
       "waterSource": "Surface Water",
       "plannedOperation": "10/14/2026",
       "comments": "Relift can only be operated when Cache River at Cotton Plant is above 7.5'",
@@ -1865,7 +1865,7 @@
       "type": "moist-soil",
       "section": "Moist-soil Units / Waterfowl Rest Areas (Closed to Hunting)",
       "huntingOpen": false,
-      "statusText": "River level too low to pump as of 12/9/26",
+      "statusText": "Actively pumping",
       "waterSource": "Surface Water",
       "plannedOperation": "10/14/2026",
       "comments": "Relift can only be operated when Cache River at Cotton Plant is above 7.5'",
@@ -2445,6 +2445,13 @@
       "maxPercent": 90
     },
     {
+      "wma": "Prairie Bayou WMA",
+      "wmaKey": "prairie bayou",
+      "units": 2,
+      "avgPercent": 88,
+      "maxPercent": 95
+    },
+    {
       "wma": "Freddie Black Choctaw Island WMA",
       "wmaKey": "choctaw island",
       "units": 7,
@@ -2473,13 +2480,6 @@
       "maxPercent": 100
     },
     {
-      "wma": "Prairie Bayou WMA",
-      "wmaKey": "prairie bayou",
-      "units": 2,
-      "avgPercent": 70,
-      "maxPercent": 80
-    },
-    {
       "wma": "Ed Gordon Point Remove WMA",
       "wmaKey": "point remove",
       "units": 23,
@@ -2504,7 +2504,7 @@
       "wma": "Frog Bayou WMA",
       "wmaKey": "frog bayou",
       "units": 21,
-      "avgPercent": 54,
+      "avgPercent": 56,
       "maxPercent": 100
     },
     {
@@ -2532,7 +2532,7 @@
       "wma": "Petit Jean River WMA",
       "wmaKey": "petit jean",
       "units": 8,
-      "avgPercent": 39,
+      "avgPercent": 40,
       "maxPercent": 100
     },
     {
@@ -2546,7 +2546,7 @@
       "wma": "Cypress Bayou WMA",
       "wmaKey": "cypress bayou",
       "units": 12,
-      "avgPercent": 27,
+      "avgPercent": 29,
       "maxPercent": 85
     },
     {
