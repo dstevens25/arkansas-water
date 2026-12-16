@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-16T15:46:49.237Z",
+  "fetched": "2026-12-16T22:52:53.776Z",
   "source": "https://www.agfc.com/hunting/waterfowl/",
   "units": [
     {
@@ -58,8 +58,8 @@
       "unit": "1",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "0% flooded",
-      "percent": 0,
+      "statusText": "10% flooded",
+      "percent": 10,
       "waterSource": "Surface Water",
       "plannedOperation": "10/05/2026",
       "wmaDisplay": "Cypress Bayou WMA"
@@ -70,8 +70,8 @@
       "unit": "2",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "60% flooded.",
-      "percent": 60,
+      "statusText": "70% flooded.",
+      "percent": 70,
       "waterSource": "Surface Water",
       "plannedOperation": "10/05/2026",
       "wmaDisplay": "Cypress Bayou WMA"
@@ -94,8 +94,8 @@
       "unit": "4",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "70% flooded",
-      "percent": 70,
+      "statusText": "80% flooded",
+      "percent": 80,
       "waterSource": "Surface Water",
       "plannedOperation": "10/05/2026",
       "wmaDisplay": "Cypress Bayou WMA"
@@ -131,8 +131,8 @@
       "unit": "7",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "0% flooded.",
-      "percent": 0,
+      "statusText": "10% flooded.",
+      "percent": 10,
       "waterSource": "Rainfall",
       "plannedOperation": "10/01/2026",
       "wmaDisplay": "Cypress Bayou WMA"
@@ -143,8 +143,8 @@
       "unit": "8",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "0% flooded.",
-      "percent": 0,
+      "statusText": "10% flooded.",
+      "percent": 10,
       "waterSource": "Rainfall",
       "plannedOperation": "10/01/2026",
       "wmaDisplay": "Cypress Bayou WMA"
@@ -155,8 +155,8 @@
       "unit": "9",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "0% flooded.",
-      "percent": 0,
+      "statusText": "10% flooded.",
+      "percent": 10,
       "waterSource": "Rainfall",
       "plannedOperation": "10/01/2026",
       "wmaDisplay": "Cypress Bayou WMA"
@@ -1156,7 +1156,7 @@
       "unit": "B",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "90% flooded. Actively pumping. (holes B9, B12, B13, B14, B16, B17, B18, B19, B20, B21, B22, B23, B24, B25, B26 are ready to hunt)",
+      "statusText": "90% flooded. Actively pumping. (holes B9, B11, B12, B13, B14, B15, B16, B17, B18, B19, B20, B21, B22, B23, B24, B25, B26 are ready to hunt)",
       "percent": 90,
       "waterSource": "Surface Water",
       "plannedOperation": "10/19/2026",
@@ -1228,8 +1228,8 @@
       "unit": "H",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "0% flooded",
-      "percent": 0,
+      "statusText": "20% flooded",
+      "percent": 20,
       "waterSource": "Rainfall",
       "plannedOperation": "10/01/2026",
       "wmaDisplay": "Steve N. Wilson Raft Creek Bottoms WMA"
@@ -1839,7 +1839,7 @@
       "type": "moist-soil",
       "section": "Moist-soil Units / Waterfowl Rest Areas (Closed to Hunting)",
       "huntingOpen": false,
-      "statusText": "",
+      "statusText": "Actively pumping",
       "waterSource": "Surface Water",
       "plannedOperation": "10/14/2026",
       "comments": "Relift can only be operated when Cache River at Cotton Plant is above 7.5'",
@@ -1852,7 +1852,7 @@
       "type": "moist-soil",
       "section": "Moist-soil Units / Waterfowl Rest Areas (Closed to Hunting)",
       "huntingOpen": false,
-      "statusText": "",
+      "statusText": "Actively pumping",
       "waterSource": "Surface Water",
       "plannedOperation": "10/14/2026",
       "comments": "Relift can only be operated when Cache River at Cotton Plant is above 7.5'",
@@ -1865,7 +1865,8 @@
       "type": "moist-soil",
       "section": "Moist-soil Units / Waterfowl Rest Areas (Closed to Hunting)",
       "huntingOpen": false,
-      "statusText": "Actively pumping",
+      "statusText": "95% flooded",
+      "percent": 95,
       "waterSource": "Surface Water",
       "plannedOperation": "10/14/2026",
       "comments": "Relift can only be operated when Cache River at Cotton Plant is above 7.5'",
@@ -2490,8 +2491,15 @@
       "wma": "Steve N. Wilson Raft Creek Bottoms WMA",
       "wmaKey": "raft creek",
       "units": 11,
-      "avgPercent": 62,
+      "avgPercent": 64,
       "maxPercent": 100
+    },
+    {
+      "wma": "Rex Hancock Black Swamp WMA",
+      "wmaKey": "black swamp",
+      "units": 3,
+      "avgPercent": 63,
+      "maxPercent": 95
     },
     {
       "wma": "Shirey Bay Rainey Brake WMA",
@@ -2522,13 +2530,6 @@
       "maxPercent": 80
     },
     {
-      "wma": "Rex Hancock Black Swamp WMA",
-      "wmaKey": "black swamp",
-      "units": 2,
-      "avgPercent": 48,
-      "maxPercent": 95
-    },
-    {
       "wma": "Petit Jean River WMA",
       "wmaKey": "petit jean",
       "units": 8,
@@ -2546,7 +2547,7 @@
       "wma": "Cypress Bayou WMA",
       "wmaKey": "cypress bayou",
       "units": 12,
-      "avgPercent": 29,
+      "avgPercent": 34,
       "maxPercent": 85
     },
     {
