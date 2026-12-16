@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-16T00:54:50.217Z",
+  "fetched": "2026-12-16T15:46:49.237Z",
   "source": "https://www.agfc.com/hunting/waterfowl/",
   "units": [
     {
@@ -204,8 +204,8 @@
       "unit": "Knobel 1",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "60% flooded.",
-      "percent": 60,
+      "statusText": "75% flooded.",
+      "percent": 75,
       "waterSource": "Rainfall",
       "plannedOperation": "10/01/2026",
       "wmaDisplay": "Dave Donaldson Black River WMA"
@@ -216,8 +216,8 @@
       "unit": "Knobel 2",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "60% flooded.",
-      "percent": 60,
+      "statusText": "75% flooded.",
+      "percent": 75,
       "waterSource": "Rainfall",
       "plannedOperation": "10/01/2026",
       "wmaDisplay": "Dave Donaldson Black River WMA"
@@ -228,8 +228,8 @@
       "unit": "Knobel 3",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "60% flooded.",
-      "percent": 60,
+      "statusText": "75% flooded.",
+      "percent": 75,
       "waterSource": "Rainfall",
       "plannedOperation": "10/01/2026",
       "wmaDisplay": "Dave Donaldson Black River WMA"
@@ -2186,8 +2186,8 @@
       "wmaKey": "black river",
       "unit": "Section 24 GTR",
       "type": "gtr",
-      "statusText": "0% Flooded. Water control structures closed.",
-      "percent": 0,
+      "statusText": "50% Flooded. Water control structures closed.",
+      "percent": 50,
       "plannedOperation": "Week of Nov. 9th",
       "gaugeLink": "Gauge Link",
       "wmaDisplay": "Dave Donaldson Black River WMA"
@@ -2219,8 +2219,8 @@
       "wmaKey": "black river",
       "unit": "Winchester GTR",
       "type": "gtr",
-      "statusText": "40% Flooded. Water control structures closed.",
-      "percent": 40,
+      "statusText": "80% Flooded. Water control structures closed.",
+      "percent": 80,
       "plannedOperation": "Week of Nov. 9th",
       "gaugeLink": "Gauge Link",
       "wmaDisplay": "Dave Donaldson Black River WMA"
@@ -2438,6 +2438,13 @@
       "maxPercent": 100
     },
     {
+      "wma": "Dave Donaldson Black River WMA",
+      "wmaKey": "black river",
+      "units": 15,
+      "avgPercent": 90,
+      "maxPercent": 100
+    },
+    {
       "wma": "Ozark Lake WMA",
       "wmaKey": "ozark lake",
       "units": 3,
@@ -2456,13 +2463,6 @@
       "wmaKey": "choctaw island",
       "units": 7,
       "avgPercent": 86,
-      "maxPercent": 100
-    },
-    {
-      "wma": "Dave Donaldson Black River WMA",
-      "wmaKey": "black river",
-      "units": 15,
-      "avgPercent": 81,
       "maxPercent": 100
     },
     {
