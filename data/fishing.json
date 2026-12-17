@@ -1,6 +1,6 @@
 {
   "source": "https://www.agfc.com/news/arkansas-wildlife-weekly-fishing-report-321/",
-  "fetched": "2026-12-17T11:26:09.904Z",
+  "fetched": "2026-12-17T20:16:28.932Z",
   "waters": [
     {
       "region": "Central Arkansas",
@@ -526,13 +526,13 @@
     },
     {
       "region": "East Arkansas",
-      "water": "Recent News",
+      "water": "AGFC Commissioner Meeting Announcement",
       "updated": null,
       "daysOld": null,
       "stale": false,
       "referenceOnly": false,
       "species": [],
-      "summary": "AGFC Boosts Arkansas Fisheries With More Than 2.5 Million Threadfin Shad Dec. 15, 2026"
+      "summary": "Dec. 17, 2026 AGFC Boosts Arkansas Fisheries With More Than 2.5 Million Threadfin Shad Dec. 15, 2026"
     }
   ],
   "kind": "fishing"

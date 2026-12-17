@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-17T11:26:10.269Z",
+  "fetched": "2026-12-17T20:16:29.220Z",
   "source": "https://www.agfc.com/hunting/waterfowl/",
   "units": [
     {
@@ -167,8 +167,8 @@
       "unit": "10",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "50% flooded. GTR flooding to begin 11/9/26",
-      "percent": 50,
+      "statusText": "70% flooded. GTR flooding to begin 11/9/26",
+      "percent": 70,
       "waterSource": "Rainfall",
       "plannedOperation": "TBD",
       "comments": "Floods with GTR",
@@ -265,8 +265,8 @@
       "unit": "5",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "60% flooded. Actively pumping",
-      "percent": 60,
+      "statusText": "85% flooded. Actively pumping",
+      "percent": 85,
       "waterSource": "Surface Water",
       "plannedOperation": "10/14/2026",
       "wmaDisplay": "Ed Gordon Point Remove WMA"
@@ -277,8 +277,8 @@
       "unit": "7A",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "85% flooded",
-      "percent": 85,
+      "statusText": "95% flooded",
+      "percent": 95,
       "waterSource": "Surface Water",
       "plannedOperation": "10/14/2026",
       "wmaDisplay": "Ed Gordon Point Remove WMA"
@@ -313,8 +313,8 @@
       "unit": "8B (Duck Trap)",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "75% flooded",
-      "percent": 75,
+      "statusText": "95% flooded",
+      "percent": 95,
       "waterSource": "Surface Water",
       "plannedOperation": "10/14/2026",
       "wmaDisplay": "Ed Gordon Point Remove WMA"
@@ -325,8 +325,8 @@
       "unit": "8C (Duck Trap)",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "60% flooded. Actively pumping",
-      "percent": 60,
+      "statusText": "85% flooded. Actively pumping",
+      "percent": 85,
       "waterSource": "Surface Water",
       "plannedOperation": "10/14/2026",
       "wmaDisplay": "Ed Gordon Point Remove WMA"
@@ -373,8 +373,8 @@
       "unit": "13C (Turkey Pond)",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "70% flooded. Actively pumping",
-      "percent": 70,
+      "statusText": "90% flooded. Actively pumping",
+      "percent": 90,
       "waterSource": "Surface Water",
       "plannedOperation": "10/14/2026",
       "wmaDisplay": "Ed Gordon Point Remove WMA"
@@ -397,8 +397,8 @@
       "unit": "Cedar Ridge",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "80% flooded. Actively pumping",
-      "percent": 80,
+      "statusText": "90% flooded. Actively pumping",
+      "percent": 90,
       "waterSource": "Surface Water",
       "plannedOperation": "10/14/2026",
       "wmaDisplay": "Ed Gordon Point Remove WMA"
@@ -445,8 +445,8 @@
       "unit": "Pig Trough",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "80% flooded. Actively pumping",
-      "percent": 80,
+      "statusText": "90% flooded. Actively pumping",
+      "percent": 90,
       "waterSource": "Surface Water",
       "plannedOperation": "10/14/2026",
       "wmaDisplay": "Ed Gordon Point Remove WMA"
@@ -469,8 +469,8 @@
       "unit": "Red gate",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "85% flooded. Actively pumping",
-      "percent": 85,
+      "statusText": "95% flooded. Actively pumping",
+      "percent": 95,
       "waterSource": "Surface Water",
       "plannedOperation": "10/14/2026",
       "wmaDisplay": "Ed Gordon Point Remove WMA"
@@ -481,8 +481,8 @@
       "unit": "Remmel Marsh",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "80% flooded",
-      "percent": 80,
+      "statusText": "90% flooded",
+      "percent": 90,
       "waterSource": "Surface Water",
       "plannedOperation": "10/14/2026",
       "wmaDisplay": "Ed Gordon Point Remove WMA"
@@ -577,8 +577,8 @@
       "unit": "6",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "70% flooded Actively Pumping",
-      "percent": 70,
+      "statusText": "90% flooded",
+      "percent": 90,
       "waterSource": "Surface water",
       "plannedOperation": "10/05/2026",
       "wmaDisplay": "Freddie Black Choctaw Island WMA"
@@ -589,8 +589,8 @@
       "unit": "7",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "65% flooded",
-      "percent": 65,
+      "statusText": "75% flooded and pumping",
+      "percent": 75,
       "waterSource": "Surface water",
       "plannedOperation": "10/05/2026",
       "wmaDisplay": "Freddie Black Choctaw Island WMA"
@@ -1107,7 +1107,7 @@
       "unit": "Dark Corner 2",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "90% flooded and actively pumping",
+      "statusText": "90% flooded",
       "percent": 90,
       "waterSource": "Groundwater",
       "plannedOperation": "10/05/2026",
@@ -1120,7 +1120,7 @@
       "unit": "Dark Corner 3",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "Once unit 2 is complete this one will be next, 0%",
+      "statusText": "0%",
       "percent": 0,
       "waterSource": "Groundwater",
       "plannedOperation": "10/05/2026",
@@ -1798,8 +1798,8 @@
       "type": "moist-soil",
       "section": "Moist-soil Units / Waterfowl Rest Areas (Closed to Hunting)",
       "huntingOpen": false,
-      "statusText": "80% flooded",
-      "percent": 80,
+      "statusText": "90% flooded",
+      "percent": 90,
       "waterSource": "Surface Water",
       "plannedOperation": "10/13/2026",
       "comments": "Stagger flood throughout the season",
@@ -1812,8 +1812,8 @@
       "type": "moist-soil",
       "section": "Moist-soil Units / Waterfowl Rest Areas (Closed to Hunting)",
       "huntingOpen": false,
-      "statusText": "20% flooded",
-      "percent": 20,
+      "statusText": "50% flooded",
+      "percent": 50,
       "waterSource": "Surface Water",
       "plannedOperation": "10/13/2026",
       "comments": "Stagger flood throughout the season. Currently pumping unit from tailwater ditch.",
@@ -1826,7 +1826,8 @@
       "type": "moist-soil",
       "section": "Moist-soil Units / Waterfowl Rest Areas (Closed to Hunting)",
       "huntingOpen": false,
-      "statusText": "Actively pumping",
+      "statusText": "80% and Actively pumping",
+      "percent": 80,
       "waterSource": "Surface Water",
       "plannedOperation": "10/14/2026",
       "comments": "Relift can only be operated when Cache River at Cotton Plant is above 7.5'",
@@ -1839,7 +1840,8 @@
       "type": "moist-soil",
       "section": "Moist-soil Units / Waterfowl Rest Areas (Closed to Hunting)",
       "huntingOpen": false,
-      "statusText": "Actively pumping",
+      "statusText": "80% and Actively pumping",
+      "percent": 80,
       "waterSource": "Surface Water",
       "plannedOperation": "10/14/2026",
       "comments": "Relift can only be operated when Cache River at Cotton Plant is above 7.5'",
@@ -1852,7 +1854,8 @@
       "type": "moist-soil",
       "section": "Moist-soil Units / Waterfowl Rest Areas (Closed to Hunting)",
       "huntingOpen": false,
-      "statusText": "Actively pumping",
+      "statusText": "95% flooded",
+      "percent": 95,
       "waterSource": "Surface Water",
       "plannedOperation": "10/14/2026",
       "comments": "Relift can only be operated when Cache River at Cotton Plant is above 7.5'",
@@ -2038,7 +2041,7 @@
       "wmaKey": "bayou meto",
       "unit": "Buckingham Flats GTR",
       "type": "gtr",
-      "statusText": "Actively pumping about 170 ac of huntable water",
+      "statusText": "Actively pumping about 270 ac of huntable water",
       "plannedOperation": "Week of Nov. 9th",
       "gaugeLink": "Gauge Link",
       "wmaDisplay": "George H. Dunklin Jr. Bayou Meto WMA"
@@ -2048,8 +2051,8 @@
       "wmaKey": "bayou meto",
       "unit": "Government Cypress GTR",
       "type": "gtr",
-      "statusText": "The water control structures are closed and the unit is  about 5% flooded.",
-      "percent": 5,
+      "statusText": "The water control structures are closed and the unit is  about 15% flooded.",
+      "percent": 15,
       "plannedOperation": "Week of Nov. 9th, based on Lower Vallier water level",
       "gaugeLink": "Gauge Link",
       "wmaDisplay": "George H. Dunklin Jr. Bayou Meto WMA"
@@ -2070,8 +2073,8 @@
       "wmaKey": "bayou meto",
       "unit": "Lower Vallier GTR",
       "type": "gtr",
-      "statusText": "The water control structures are closed and the unit is about 5% flooded.",
-      "percent": 5,
+      "statusText": "The water control structures are closed and the unit is about 50% flooded.",
+      "percent": 50,
       "plannedOperation": "Week of Nov. 9th",
       "gaugeLink": "Gauge Link",
       "wmaDisplay": "George H. Dunklin Jr. Bayou Meto WMA"
@@ -2081,8 +2084,8 @@
       "wmaKey": "bayou meto",
       "unit": "Upper Vallier GTR",
       "type": "gtr",
-      "statusText": "0% flooded",
-      "percent": 0,
+      "statusText": "20% flooded",
+      "percent": 20,
       "plannedOperation": "Week of Nov. 9th, based on Lower Vallier water level",
       "gaugeLink": "Gauge Link",
       "wmaDisplay": "George H. Dunklin Jr. Bayou Meto WMA"
@@ -2092,8 +2095,8 @@
       "wmaKey": "bayou meto",
       "unit": "Walter Will Bryant ‐ Cannon Brake GTR",
       "type": "gtr",
-      "statusText": "The water control structures are closed and the unit is about 5% flooded.",
-      "percent": 5,
+      "statusText": "The water control structures are closed and the unit is about 25% flooded.",
+      "percent": 25,
       "plannedOperation": "Week of Nov. 9th, variable based on flowage easements",
       "gaugeLink": "Gauge Link",
       "wmaDisplay": "George H. Dunklin Jr. Bayou Meto WMA"
@@ -2145,8 +2148,8 @@
       "wmaKey": "cypress bayou",
       "unit": "Cypress Bayou GTR",
       "type": "gtr",
-      "statusText": "0% flooded. Water control stucture closed.",
-      "percent": 0,
+      "statusText": "60% flooded. Water control stucture closed.",
+      "percent": 60,
       "plannedOperation": "Week of Nov. 9th",
       "wmaDisplay": "Cypress Bayou WMA"
     },
@@ -2439,6 +2442,13 @@
       "maxPercent": 100
     },
     {
+      "wma": "Freddie Black Choctaw Island WMA",
+      "wmaKey": "choctaw island",
+      "units": 7,
+      "avgPercent": 91,
+      "maxPercent": 100
+    },
+    {
       "wma": "Dave Donaldson Black River WMA",
       "wmaKey": "black river",
       "units": 15,
@@ -2460,13 +2470,6 @@
       "maxPercent": 95
     },
     {
-      "wma": "Freddie Black Choctaw Island WMA",
-      "wmaKey": "choctaw island",
-      "units": 7,
-      "avgPercent": 86,
-      "maxPercent": 100
-    },
-    {
       "wma": "Galla Creek WMA",
       "wmaKey": "galla creek",
       "units": 1,
@@ -2477,15 +2480,29 @@
       "wma": "George H. Dunklin Jr. Bayou Meto WMA",
       "wmaKey": "bayou meto",
       "units": 24,
-      "avgPercent": 71,
+      "avgPercent": 75,
       "maxPercent": 100
+    },
+    {
+      "wma": "Rex Hancock Black Swamp WMA",
+      "wmaKey": "black swamp",
+      "units": 6,
+      "avgPercent": 74,
+      "maxPercent": 95
     },
     {
       "wma": "Ed Gordon Point Remove WMA",
       "wmaKey": "point remove",
       "units": 23,
-      "avgPercent": 67,
+      "avgPercent": 73,
       "maxPercent": 100
+    },
+    {
+      "wma": "Holland Bottoms WMA",
+      "wmaKey": "holland bottoms",
+      "units": 2,
+      "avgPercent": 70,
+      "maxPercent": 90
     },
     {
       "wma": "Steve N. Wilson Raft Creek Bottoms WMA",
@@ -2493,13 +2510,6 @@
       "units": 11,
       "avgPercent": 64,
       "maxPercent": 100
-    },
-    {
-      "wma": "Rex Hancock Black Swamp WMA",
-      "wmaKey": "black swamp",
-      "units": 3,
-      "avgPercent": 63,
-      "maxPercent": 95
     },
     {
       "wma": "Shirey Bay Rainey Brake WMA",
@@ -2523,11 +2533,11 @@
       "maxPercent": 100
     },
     {
-      "wma": "Holland Bottoms WMA",
-      "wmaKey": "holland bottoms",
-      "units": 2,
-      "avgPercent": 50,
-      "maxPercent": 80
+      "wma": "Cypress Bayou WMA",
+      "wmaKey": "cypress bayou",
+      "units": 12,
+      "avgPercent": 40,
+      "maxPercent": 85
     },
     {
       "wma": "Petit Jean River WMA",
@@ -2542,13 +2552,6 @@
       "units": 3,
       "avgPercent": 37,
       "maxPercent": 100
-    },
-    {
-      "wma": "Cypress Bayou WMA",
-      "wmaKey": "cypress bayou",
-      "units": 12,
-      "avgPercent": 34,
-      "maxPercent": 85
     },
     {
       "wma": "Sulphur River WMA",
