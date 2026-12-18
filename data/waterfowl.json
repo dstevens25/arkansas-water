@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-17T21:49:29.581Z",
+  "fetched": "2026-12-18T10:55:45.254Z",
   "source": "https://www.agfc.com/hunting/waterfowl/",
   "units": [
     {
@@ -240,8 +240,8 @@
       "unit": "Little Grassy",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "0%, Will be flooded as water levels in Bois D'Arc lake recover",
-      "percent": 0,
+      "statusText": "5%, Will be flooded as water levels in Bois D'Arc lake recover",
+      "percent": 5,
       "waterSource": "Surface Water",
       "plannedOperation": "10/26/2026",
       "comments": "flooded with water from Bois D' Arc Lake and rainfall",
@@ -2234,8 +2234,8 @@
       "wmaKey": "dr. lester sitzes, iii bois d' arc",
       "unit": "Bois d'Arc Lower GTR",
       "type": "gtr",
-      "statusText": "10% flooded.  water control structures are closed and water is being released from Bois D Arc Lake",
-      "percent": 10,
+      "statusText": "20% flooded.  water control structures are closed and water is being released from Bois D Arc Lake",
+      "percent": 20,
       "plannedOperation": "Dec. 1 (established date since 2017 on three southernmost WMAs due to later dormancy)",
       "wmaDisplay": "Dr. Lester Sitzes, III Bois D' Arc WMA"
     },
@@ -2244,8 +2244,8 @@
       "wmaKey": "dr. lester sitzes, iii bois d' arc",
       "unit": "Bois d'Arc Upper GTR",
       "type": "gtr",
-      "statusText": "5% flooded.  water control structures are closed",
-      "percent": 5,
+      "statusText": "10% flooded.  water control structures are closed",
+      "percent": 10,
       "plannedOperation": "Dec. 1 (established date since 2017 on three southernmost WMAs due to later dormancy)",
       "wmaDisplay": "Dr. Lester Sitzes, III Bois D' Arc WMA"
     },
@@ -2554,6 +2554,13 @@
       "maxPercent": 100
     },
     {
+      "wma": "Dr. Lester Sitzes, III Bois D' Arc WMA",
+      "wmaKey": "dr. lester sitzes, iii bois d' arc",
+      "units": 2,
+      "avgPercent": 15,
+      "maxPercent": 20
+    },
+    {
       "wma": "Sulphur River WMA",
       "wmaKey": "sulphur river",
       "units": 1,
@@ -2568,18 +2575,11 @@
       "maxPercent": 10
     },
     {
-      "wma": "Dr. Lester Sitzes, III Bois D' Arc WMA",
-      "wmaKey": "dr. lester sitzes, iii bois d' arc",
-      "units": 2,
-      "avgPercent": 8,
-      "maxPercent": 10
-    },
-    {
       "wma": "Dr. Lester Sitzes III Bois D'Arc WMA",
       "wmaKey": "dr. lester sitzes iii bois d'arc",
       "units": 1,
-      "avgPercent": 0,
-      "maxPercent": 0
+      "avgPercent": 5,
+      "maxPercent": 5
     },
     {
       "wma": "Ozan WMA",
