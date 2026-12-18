@@ -1,13 +1,13 @@
 {
-  "source": "https://www.agfc.com/news/arkansas-wildlife-weekly-fishing-report-321/",
-  "fetched": "2026-12-18T10:55:45.010Z",
+  "source": "https://www.agfc.com/news/arkansas-wildlife-weekly-fishing-report-322/",
+  "fetched": "2026-12-18T20:17:49.660Z",
   "waters": [
     {
       "region": "Central Arkansas",
       "water": "Little Red River",
-      "updated": "2026-11-12",
-      "daysOld": 36,
-      "stale": true,
+      "updated": "2026-12-18",
+      "daysOld": 0,
+      "stale": false,
       "referenceOnly": false,
       "species": [
         "trout"
@@ -28,52 +28,39 @@
     {
       "region": "Central Arkansas",
       "water": "Harris Brake Lake",
-      "updated": "2026-11-12",
-      "daysOld": 36,
-      "stale": true,
+      "updated": "2026-12-18",
+      "daysOld": 0,
+      "stale": false,
       "referenceOnly": false,
       "species": [
         "largemouth bass",
         "white bass",
-        "crappie",
-        "catfish"
-      ],
-      "summary": "(updated 11-12-2026) Bing Watkins at Harris Brake Lake Resort (501-889-2745) said the anglers tell her they get out before sunrise and catch some crappie, not many. They are using minnows for bait. After the sun comes out, they stop biting. She has not heard anything about catfish. White bass are biting “pretty good,” she said, with them caught right off the shoreline. Some largemouth bass are bit"
-    },
-    {
-      "region": "Central Arkansas",
-      "water": "Lake Overcup",
-      "updated": "2026-10-29",
-      "daysOld": 50,
-      "stale": true,
-      "referenceOnly": false,
-      "species": [
         "crappie"
       ],
-      "summary": "(updated 10-29-2026) The Arkansas Crappie Trail held a tournament on Overcup on Oct. 24, and they picked a decent weekend to search for a crappie bite. Lamar Bunting and Gene Neumeier caught a winning 9.12 pounds with five fish. Their best fish measured 2.37 pounds. Steve Adams had 8.73 pounds of fish (including a 2.62-pound crappie) and Cody Kelley caught 8.60 pounds, slipping into third place by"
+      "summary": "(updated 12-18-2026) Bing Watkins at Harris Brake Lake Resort (501-889-2745) said a few anglers had been catching some crappie off the shoreline areas, but they’re mostly little. The water around much of the lake is “way too low,” she said. There are some deeper holes on the other side of the lake from her shop, and one angler fishing there from a boat reported catching some decent-size crappie. A"
     },
     {
       "region": "Central Arkansas",
       "water": "Brewer Lake",
-      "updated": "2026-11-12",
-      "daysOld": 36,
-      "stale": true,
+      "updated": "2026-12-18",
+      "daysOld": 0,
+      "stale": false,
       "referenceOnly": false,
       "species": [
         "largemouth bass",
         "crappie"
       ],
-      "summary": "(update 11-12-2026) AGFC staff noted that several people called in recent weeks asking about the launchability at Brewer Lake. Nick Feltz, supervisor in the Mayflower office, said, “You can definitely still launch from the south ramp, but the lake is really low and folks need to use extreme caution.” Brewer Lake is a good getaway in the fall for crappie fishing as well as picking up some decent-si"
+      "summary": "(update 12-18-2026) AGFC staff noted that despite extremely low water, anglers can launch from the south ramp, but use extreme caution. Brewer Lake is a good getaway in late fall and early winter for crappie fishing as well as picking up some decent-sized largemouth bass. For crappie, focus on coves in the northern portion of the lake. Look for bass during cool to cold temps around secondary point"
     },
     {
       "region": "Central Arkansas",
       "water": "Lake Maumelle",
-      "updated": "2026-11-12",
-      "daysOld": 36,
-      "stale": true,
+      "updated": "2026-12-18",
+      "daysOld": 0,
+      "stale": false,
       "referenceOnly": false,
       "species": [],
-      "summary": "(updated 11-12-2026) WestRock Landing in Roland (501-658-5598) said in its most recent report that the front launch ramp and the back launch ramp were both temporarily closed due to the low water levels."
+      "summary": "(updated 12-18-2026) WestRock Landing in Roland (501-658-5598) said in its most recent report that the front launch ramp and the back launch ramp were both temporarily closed due to the low water levels."
     },
     {
       "region": "Central Arkansas",
@@ -88,16 +75,17 @@
     {
       "region": "Central Arkansas",
       "water": "Little Maumelle River",
-      "updated": "2026-11-12",
-      "daysOld": 36,
-      "stale": true,
+      "updated": "2026-12-18",
+      "daysOld": 0,
+      "stale": false,
       "referenceOnly": false,
       "species": [
-        "black bass",
+        "largemouth bass",
         "crappie",
+        "bream",
         "catfish"
       ],
-      "summary": "(update 11-12-2026) Ray Hudson at River Valley Marina (501-517-1250) said a lot of people are fishing here this week between deer seasons (alternative firearms were in October; modern gun opens Saturday), and they’re catching lots of crappie. The crappie are biting in 3-4 feet of water around the green timber. They’re still favoring the jigs in either black/chartreuse or red/chartreuse. Black bass"
+      "summary": "(update 12-18-2026) Ray Hudson at River Valley Marina (501-517-1250) said the water is clear and normal. Crappie have been on fire, while the largemouth bass have been caught in 5-6 feet of water on soft plastics and even on an A-rig, he said. Also, some deep-running crankbaits have been working on the bass. He’s heard nothing on catfish or bream from other anglers, but Ray said he caught a couple"
     },
     {
       "region": "Central Arkansas",
@@ -134,45 +122,45 @@
     {
       "region": "North Arkansas",
       "water": "Cotter Area",
-      "updated": "2026-11-12",
-      "daysOld": 36,
-      "stale": true,
+      "updated": "2026-12-18",
+      "daysOld": 0,
+      "stale": false,
       "referenceOnly": false,
       "species": [
         "trout"
       ],
-      "levelMsl": 652.47,
-      "feetBelowNormal": 7,
-      "summary": "(updated 11-12-2026) Cotter Trout Dock (870-435-6525) said Bull Shoals Lake is sitting at 652.47 feet msl, almost 7 feet below normal power pool. The water level below Bull Shoals Dam has been at minimum flow — very low and conducive to wading — every morning, but later daytime generation arrives in pulses, sometimes pretty high and for several hours at a time, as the lake continues to drop after "
+      "levelMsl": 651.19,
+      "flowCfs": 700,
+      "summary": "(updated 12-18-2026) Cotter Trout Dock (870-435-6525) said, “Now is the time to enjoy real peace on the river — an unexpected Christmas gift. There’s a lot to distract us between Thanksgiving and Christmas, causing some anglers to delay their fishing outings, leading to less traffic on the river, which provides quieter and solitude. “Bull Shoals Lake is sitting at 651.19 feet msl, more than 7 feet"
     },
     {
       "region": "North Arkansas",
       "water": "Calico Rock Area",
-      "updated": "2026-11-12",
-      "daysOld": 36,
-      "stale": true,
+      "updated": "2026-12-18",
+      "daysOld": 0,
+      "stale": false,
       "referenceOnly": false,
       "species": [
-        "largemouth bass",
+        "smallmouth bass",
         "trout"
       ],
-      "summary": "(updated 11-12-2026) Dave McCulley, owner of Jenkins Fishing Service in Calico Rock, said, “We have seen varied water levels, with lows under 2.5 feet and high water over 5 feet a couple of days but mainly around 4 feet. Fishing has been great in the mornings before the rising water arrives. Our guides report a lot of success using quarter-ounce Thomas Colorado nickel/gold spoons. Other fishermen "
+      "summary": "(updated 12-18-2026) Dave McCulley, owner of Jenkins Fishing Service in Calico Rock, said, “We have seen water levels vary from under 3 feet to over 6 feet. With the colder temperatures, we are seeing more demand for electricity, resulting in more generation from both Bull Shoals and Norfork dams at peak hours. Drift-fishing has been effective using inline spinners with Uncommon Bait UV eggs and t"
     },
     {
       "region": "North Arkansas",
       "water": "Bull Shoals Lake",
-      "updated": "2026-11-12",
-      "daysOld": 36,
-      "stale": true,
+      "updated": "2026-12-18",
+      "daysOld": 0,
+      "stale": false,
       "referenceOnly": false,
       "species": [
         "crappie",
         "walleye",
         "bass"
       ],
-      "feetBelowNormal": 6,
-      "waterTempF": 66,
-      "summary": "For the Army Corps of Engineers’ real-time outflow report from Bull Shoals Dam, visit the Corps’ Little Rock office website. (updated 11-12-2026) Fishing guide Del Colvin at Bull Shoals Lake (815-592-4302), delcolvinfishing.com, said the water temperature dropped to 66 degrees, give or take. The lake is at level 652, or 6 feet below normal pool. Fishing has had its ups and down; temperature is dro"
+      "levelMsl": 651,
+      "waterTempF": 55,
+      "summary": "For the Army Corps of Engineers’ real-time outflow report from Bull Shoals Dam, visit the Corps’ Little Rock office website. (updated 12-18-2026) Fishing guide Del Colvin at Bull Shoals Lake (815-592-4302), delcolvinfishing.com, said the water temperature has fallen to around 55 degrees The lake is at level 651 feet msl. “Fishing has had its ups and downs as the fronts come and go; temps are dropp"
     },
     {
       "region": "North Arkansas",
@@ -200,9 +188,9 @@
     {
       "region": "Northwest Arkansas",
       "water": "Beaver Lake",
-      "updated": "2026-11-12",
-      "daysOld": 36,
-      "stale": true,
+      "updated": "2026-12-18",
+      "daysOld": 0,
+      "stale": false,
       "referenceOnly": false,
       "species": [
         "crappie",
@@ -210,62 +198,61 @@
         "walleye",
         "stripers"
       ],
-      "levelMsl": 1111.3,
-      "summary": "For the Army Corps of Engineers’ real-time outflow report from Beaver Lake Dam, visit the Corps’ Little Rock office website. (updated 11-12-2026) Jon Conklin with FishOn Guide Service (479-233-3474) said Beaver Lake level is 1,111.30 feet msl, stable from the last report. Water temperature is in the lower 60s. “Turnover is finishing up. Lake water will start to clean up as it cools. The south end "
+      "levelMsl": 1110.43,
+      "summary": "For the Army Corps of Engineers’ real-time outflow report from Beaver Lake Dam, visit the Corps’ Little Rock office website. (updated 12-18-2026) Jon Conklin with FishOn Guide Service (479-233-3474) said, “Well this year went by fast. The older I get, that speed dramatically increases. “Beaver Lake has been stable, sitting at 1,110.43 feet msl, and has been in that range for a month or so even tho"
     },
     {
       "region": "Northwest Arkansas",
       "water": "Beaver Tailwater",
-      "updated": "2026-11-12",
-      "daysOld": 36,
-      "stale": true,
+      "updated": "2026-12-18",
+      "daysOld": 0,
+      "stale": false,
       "referenceOnly": false,
       "species": [
-        "spotted bass",
         "walleye",
         "trout"
       ],
-      "summary": "NOTE: The Arkansas Game and Fish Commission changed trout limits for the White River below Bull Shoals Dam, effective Feb. 1, 2026, due to significant loss of stocking population at two Arkansas hatcheries in 2025. Anglers may keep two trout daily; all trout 14 inches or longer must be released immediately. This rule is in effect until further notice. (updated 11-12-2026) Guide Austin Kennedy (479"
+      "summary": "NOTE: The Arkansas Game and Fish Commission changed trout limits for the White River below Bull Shoals Dam, effective Feb. 1, 2026, due to significant loss of stocking population at two Arkansas hatcheries in 2025. Anglers may keep two trout daily; all trout 14 inches or longer must be released immediately. This rule is in effect until further notice. (updated 12-18-2026) Guide Austin Kennedy (479"
     },
     {
       "region": "Northeast Arkansas",
       "water": "Lake Charles",
-      "updated": "2026-11-12",
-      "daysOld": 36,
-      "stale": true,
+      "updated": "2026-12-18",
+      "daysOld": 0,
+      "stale": false,
       "referenceOnly": false,
       "species": [
         "crappie",
-        "bream",
         "catfish",
         "bass"
       ],
-      "summary": "(updated 11-12-2026) Marsha Robinson at Lake Charles State Park (870-878-6595) said the lake’s surface water temperature is tumbling and falling as low as 60.4 degrees earlier this week. Catfish are all that she heard about this past week; there were no reports on bream, crappie or bass. Catfish have been excellent both on cut bait and blood bait. Most of the catches are coming on jigs or limbline"
+      "summary": "(updated 12-18-2026) Lake Charles State Park (870-878-6595) has had low water for most of 2026. The best fishing is typically for crappie during this time of the year, though bass and catfish will also bite. Catfish like both cut bait and blood bait now, and a lot of locals use jigs or limblines for cats. Use minnows now for crappie, though jigs will also work."
     },
     {
       "region": "Northeast Arkansas",
       "water": "Lake Poinsett",
-      "updated": "2026-10-29",
-      "daysOld": 50,
-      "stale": true,
+      "updated": "2026-12-18",
+      "daysOld": 0,
+      "stale": false,
       "referenceOnly": false,
       "species": [
+        "black bass",
+        "crappie",
         "bream"
       ],
-      "summary": "(updated 10-29-2026) The AGFC Fisheries Division had an update on fishing Lake Poinsett as we hate into the last third of fall. The foliage is in perfect splendor, cooler temperatures are here, and there are some great fishing opportunities to be had. Since its renovation and reopening in 2022, Lake Poinsett has developed an impressive fishery for redear sunfish (commonly called “shellcrackers\"). "
+      "summary": "(updated 12-18-2026) Since its renovation and reopening in 2022, Lake Poinsett has developed an impressive fishery for redear sunfish (commonly called “shellcrackers\"). The AGFC’s northeast region fisheries biologists, led by the region’s new supervisor Micah Tindall, who moved up from the Fisheries Division’s Brinkley office, report that it’s now common to see these bream reaching an impressive 9"
     },
     {
       "region": "Northeast Arkansas",
       "water": "Spring River",
-      "updated": "2026-11-05",
-      "daysOld": 43,
+      "updated": "2026-12-04",
+      "daysOld": 14,
       "stale": true,
       "referenceOnly": false,
       "species": [
-        "smallmouth bass",
-        "trout"
+        "smallmouth bass"
       ],
-      "summary": "(updated 11-5-2026) Mark Crawford with springriverfliesandguides.com (870-955-8300) said water level remains low with clear water clarity. The area remains very dry with record low water levels. It’s a great time for small-stream fishing with the low water. Search out deeper pools and riffles and tail-out pockets below riffles. The low, clear conditions have made for great dry fly and nymph fishin"
+      "summary": "(updated 12-4-2026) Mark Crawford with springriverfliesandguides.com (870-955-8300) said, “Dry, dry, dry. Water levels are very low with clear water clarity. It has been very dry in the area for a long time. The river is very low. It looks just like a small western stream now. Tons of mayflies and caddis hatching on sunny days. Sight fishing is really good lately with the clear water. “Plenty of r"
     },
     {
       "region": "Northeast Arkansas",
@@ -290,9 +277,9 @@
     {
       "region": "Southeast Arkansas",
       "water": "Cane Creek Lake",
-      "updated": "2026-11-12",
-      "daysOld": 36,
-      "stale": true,
+      "updated": "2026-12-18",
+      "daysOld": 0,
+      "stale": false,
       "referenceOnly": false,
       "species": [
         "crappie",
@@ -300,27 +287,27 @@
         "catfish",
         "bass"
       ],
-      "summary": "(updated 11-12-2026) Shelley Burr at Cane Creek State Park, (870-628-4714) reported most recently that the lake is very low and overrun with lily pads. Few anglers were venturing out. Cane Creek Lake is a 1,700-acre lake in Lincoln County that was built in 1986 and is owned and managed by the AGFC. It is stocked with bass, crappie, bream and catfish. The visitor center offers a pier. The lake has "
+      "summary": "(updated 12-18-2026) Shelley Burr at Cane Creek State Park, (870-628-4714) reported most recently that the lake was very low and overrun with lily pads. Few anglers were venturing out in late fall. Cane Creek Lake is a 1,700-acre lake in Lincoln County that was built in 1986 and is owned and managed by the AGFC. It is stocked with bass, crappie, bream and catfish. The visitor center offers a pier."
     },
     {
       "region": "Southeast Arkansas",
       "water": "Lake Monticello",
-      "updated": "2026-11-12",
-      "daysOld": 36,
-      "stale": true,
+      "updated": "2026-12-18",
+      "daysOld": 0,
+      "stale": false,
       "referenceOnly": false,
       "species": [
         "crappie",
         "bass"
       ],
-      "summary": "(updated 11-12-2026) This one-time great trophy bass destination when it first opened in the 1990s appears headed back to that designation again, based on what anglers have been catching in the past few months since regulations were eased on bass and crappie. Two bass over 10 pounds were pulled out during the spring, one qualifying for the AGFC’s Legacy Lunker program before the March 31 cutoff. A"
+      "summary": "(updated 12-18-2026) This one-time great trophy bass destination when it first opened in the 1990s appears headed back to that designation again, based on what anglers have been catching in the past few months since regulations were eased on bass and crappie. Two bass over 10 pounds were pulled out during the spring, one qualifying for the AGFC’s Legacy Lunker program before the March 31 cutoff. A"
     },
     {
       "region": "Southeast Arkansas",
       "water": "Lake Chicot",
-      "updated": "2026-11-12",
-      "daysOld": 36,
-      "stale": true,
+      "updated": "2026-12-18",
+      "daysOld": 0,
+      "stale": false,
       "referenceOnly": false,
       "species": [
         "crappie",
@@ -328,28 +315,28 @@
         "catfish",
         "bass"
       ],
-      "summary": "(updated 11-12-2026) Shaun Mercer at Lake Chicot State Park said in his most recent check at Lake Chicot that temperature had cooled to 68-72 degrees and the crappie were starting to turn on. The key has been 8 feet of water. Anglers were catching them on Bobby Garland Baby Shad on a white jighead, and Mercer said he's only seen people using jigs — no shiners. One angler recently came in with abou"
+      "summary": "(updated 12-18-2026) Shaun Mercer at Lake Chicot State Park said in his most recent check at Lake Chicot that the crappie had turned on. Anglers should key in on 8 feet of water. Bobby Garland Baby Shad on a white jighead were working, and Mercer said he had only seen people using jigs — no shiners. \"Anything that looks like a shad or a minnow, or anything white, seems to be what they want,\" Merce"
     },
     {
       "region": "Southeast Arkansas",
       "water": "White River/Arkansas River (Pool 2)/Trusten Holder WMA",
-      "updated": "2026-11-12",
-      "daysOld": 36,
-      "stale": true,
+      "updated": "2026-12-18",
+      "daysOld": 0,
+      "stale": false,
       "referenceOnly": false,
       "species": [
         "crappie",
         "catfish",
         "bass"
       ],
-      "summary": "(updated 11-12-2026) Webb’s Sporting Goods (870-946-0347) in DeWitt (1970 S. Whitehead Drive) said the White River, the waters in Trusten Holder WMA and surrounding backwaters offer fall fishing opportunities. For crappie, try jigs and minnows around brush and deeper structure. For bass, shad-colored crankbaits and soft plastics around channel edges will work best. Catfish will take to cut bait an"
+      "summary": "(updated 12-18-2026) Webb’s Sporting Goods (870-946-0347) in DeWitt (1970 S. Whitehead Drive) said the White River, the waters in Trusten Holder WMA and surrounding backwaters offer late fall fishing opportunities. For crappie, try jigs and minnows around brush and deeper structure. For bass, shad-colored crankbaits and soft plastics around channel edges will work best. Catfish will take to cut ba"
     },
     {
       "region": "Southwest Arkansas",
       "water": "Millwood Lake",
-      "updated": "2026-11-12",
-      "daysOld": 36,
-      "stale": true,
+      "updated": "2026-12-18",
+      "daysOld": 0,
+      "stale": false,
       "referenceOnly": false,
       "species": [
         "white bass",
@@ -358,23 +345,18 @@
         "bream",
         "catfish"
       ],
-      "levelMsl": 259.2,
-      "waterTempF": 65,
-      "flowCfs": 171,
-      "summary": "For the Army Corps of Engineers’ real-time lake level and outflow report from Millwood Lake Dam, visit the Corps Little Rock office website. (updated 11-12-2026) Mike Siefert at Millwood Lake Guide Service said the main focus is still the discovery over the past two weeks of giant salvinia in the lake. It’s been found in numerous locations along Little River, especially near the White Cliffs campg"
+      "flowCfs": 172,
+      "summary": "For the Army Corps of Engineers’ real-time lake level and outflow report from Millwood Lake Dam, visit the Corps Little Rock office website. (updated 12-18-2026) Mike Siefert at Millwood Lake Guide Service said the water temperature on Millwood has dropped again. This week it’s been ranging 44-50 degrees, depending on location. The lake level is about 2 inches above normal pool, while the release "
     },
     {
       "region": "Southwest Arkansas",
       "water": "DeGray Lake",
-      "updated": "2026-10-29",
-      "daysOld": 50,
-      "stale": true,
-      "referenceOnly": false,
-      "species": [
-        "crappie",
-        "bass"
-      ],
-      "summary": "For the most updated lake level at DeGray Lake, click here. (updated 10-29-2026) Philip Kastner of Trader Bill’s Outdoors in Little Rock and Hot Springs again noted on the weekly “Wild Side Show” on KABZ-FM, 103.7 The Buzz on Tuesday how much below normal pool the “big” lakes are. The surface temperature has fallen into the mid-70s on average. The water color is still gin clear. Earlier this month"
+      "updated": null,
+      "daysOld": null,
+      "stale": false,
+      "referenceOnly": true,
+      "species": [],
+      "summary": "For the most updated lake level at DeGray Lake, click here."
     },
     {
       "region": "Southwest Arkansas",
@@ -419,37 +401,38 @@
     {
       "region": "South-Central Arkansas",
       "water": "White Oak Lake Area",
-      "updated": null,
-      "daysOld": null,
+      "updated": "2026-12-28",
+      "daysOld": -10,
       "stale": false,
       "referenceOnly": false,
-      "species": [],
+      "species": [
+        "largemouth bass"
+      ],
       "noReport": true,
-      "summary": "No reports."
+      "summary": "No reports. (updated 12-28-2026) Three largemouth bass were caught earlier this year, each topping 10 pounds, and that qualified them for the Arkansas Legacy Lunker program. All three were transferred to the Joe Hogan State Fish Hatchery in Lonoke. Since being renovated and reopened in 2013, Lower White Oak has been turning out a number of double-digit and near-double-digit bass, and the Legacy Lu"
     },
     {
       "region": "West-Central Arkansas",
       "water": "Lake Atkins",
-      "updated": "2026-11-12",
-      "daysOld": 36,
-      "stale": true,
+      "updated": "2026-12-18",
+      "daysOld": 0,
+      "stale": false,
       "referenceOnly": false,
       "species": [],
-      "summary": "(updated 11-12-2026) Lucky Landing as a bait shop and restaurant is not open, but the AGFC’s access to Lake Atkins and fishing pier remain open to all anglers, according to the AGFC’s Frank Leone, supervisor of the Russellville district."
+      "summary": "(updated 12-18-2026) Lucky Landing as a bait shop and restaurant is not open, but the AGFC’s access to Lake Atkins and fishing pier remain open to all anglers, according to the AGFC’s Frank Leone, supervisor of the Russellville district."
     },
     {
       "region": "West-Central Arkansas",
       "water": "Lake Catherine Tailwater (Below Carpenter Dam)",
-      "updated": "2026-11-12",
-      "daysOld": 36,
-      "stale": true,
+      "updated": "2026-12-18",
+      "daysOld": 0,
+      "stale": false,
       "referenceOnly": false,
       "species": [
-        "white bass",
         "trout"
       ],
-      "waterTempF": 60,
-      "summary": "For weekly flow releases from Carpenter Dam, visit www.entergy.com/hydro (updated 11-12-2026) Shane Goodner, owner of Catch’em All Guide Service, reports that water temperature below the dam is 60 degrees with slightly stained conditions in the tailrace. Entergy was running 10-hour generation periods starting in the late afternoon. However, with the fall season underway, this schedule has changed "
+      "waterTempF": 51,
+      "summary": "For weekly flow releases from Carpenter Dam, visit www.entergy.com/hydro (updated 12-18-2026) Shane Goodner, owner of Catch’em All Guide Service, reports that water temperature below the dam is 51 degrees with clear conditions in the tailrace. Both lakes Catherine and Hamilton have been lowered 3 feet for the annual winter drawdown and will remain at this stage until early March, when the refill i"
     },
     {
       "region": "West-Central Arkansas",
@@ -465,12 +448,14 @@
     {
       "region": "West-Central Arkansas",
       "water": "Lake Hamilton",
-      "updated": "2026-10-29",
-      "daysOld": 50,
+      "updated": "2025-12-18",
+      "daysOld": 365,
       "stale": true,
       "referenceOnly": false,
-      "species": [],
-      "summary": "(updated 10-29-2026) Philip Kastner of Trader Bill’s Outdoors in Little Rock and Hot Springs noted on the weekly “Wild Side Show” on KABZ-FM, 103.7 The Buzz on Tuesday how much below normal pool the “big” lakes are in the area, and with the long-lasting summer-like conditions, boat owners would be wise to consider winterizing their boats now before winter comes. He notes that Lake Hamilton will st"
+      "species": [
+        "crappie"
+      ],
+      "summary": "(updated 12-18-2025) Capt. Darryl Morris of Family Fishing Trips (501-844-5418) said he’s not doing much fishing at the moment, but he has these suggestions for anglers fishing the Hot Springs area lakes during the colder weather: “As the water gets colder, the crappie go deeper in the channels and on points, and the bite is light. Cold water, cold slow-moving fish.” Lake Hamilton has been drawn d"
     },
     {
       "region": "West-Central Arkansas",
@@ -486,12 +471,11 @@
     {
       "region": "West-Central Arkansas",
       "water": "Lake Ouachita",
-      "updated": "2026-11-12",
-      "daysOld": 36,
-      "stale": true,
+      "updated": "2026-12-18",
+      "daysOld": 0,
+      "stale": false,
       "referenceOnly": false,
       "species": [
-        "spotted bass",
         "black bass",
         "crappie",
         "bream",
@@ -499,10 +483,10 @@
         "walleye",
         "stripers"
       ],
-      "levelMsl": 568.68,
+      "levelMsl": 568.53,
       "feetBelowNormal": 9,
-      "waterTempF": 70,
-      "summary": "For the current lake level at Blakely Dam, click here. (updated 11-12-2026) Mountain Harbor Resort and Spa (870-867-2191/800-832-2276 out-of-state) reports that black bass are good. Throw your favorite topwater for lots of fun, or drop-shot a live crawfish for spotted bass in the 15- to 30-foot range on points or brush. Crappie are very slow but trying to pick up. These fish have been deeper; try "
+      "waterTempF": 56,
+      "summary": "For the current lake level at Blakely Dam, click here. (updated 12-18-2026) Mountain Harbor Resort and Spa (870-867-2191/800-832-2276 out-of-state) reports that black bass are fair. Try a big jig in and around the grass. Crappie are very slow. These fish have been deeper; try 20-40 feet near brush. No reports on walleyes, stripers, bream or catfish. Water temperature is ranging 54-58 degrees. Wate"
     },
     {
       "region": "West-Central Arkansas",
@@ -512,7 +496,7 @@
       "stale": false,
       "referenceOnly": false,
       "species": [],
-      "summary": "For the Army Corps of Engineers’ real-time lake level and outflow reports from Blue Mountain Lake, visit the Corps’ Little Rock office website. NOTE: Blue Mountain Lake was lowered earlier this year twice, the most recent to 374 feet through Nov. 1, 2026, for the improvement of habitat for waterfowl and other aquatic species. The drawdown is over. Call 479-947-2372 for more information."
+      "summary": "For the Army Corps of Engineers’ real-time lake level and outflow reports from Blue Mountain Lake, visit the Corps’ Little Rock office website. NOTE: Blue Mountain Lake is undergoing a two-phase drawdown proposed by the Army Corps of Engineers to improve aquatic and waterfowl habitat by exposing mudflats for seeding and for critical maintenance on the lake’s intake structure. Phase one began Sept."
     },
     {
       "region": "East Arkansas",
