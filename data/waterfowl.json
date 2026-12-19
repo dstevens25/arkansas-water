@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-18T20:17:49.985Z",
+  "fetched": "2026-12-19T10:27:07.411Z",
   "source": "https://www.agfc.com/hunting/waterfowl/",
   "units": [
     {
@@ -721,8 +721,8 @@
       "unit": "12",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "0% and actively pumping",
-      "percent": 0,
+      "statusText": "50% and actively pumping",
+      "percent": 50,
       "waterSource": "Surface Water",
       "plannedOperation": "10/05/2026",
       "wmaDisplay": "Frog Bayou WMA"
@@ -733,8 +733,8 @@
       "unit": "13",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "40% flooded",
-      "percent": 40,
+      "statusText": "30% flooded",
+      "percent": 30,
       "waterSource": "Surface Water",
       "plannedOperation": "10/05/2026",
       "wmaDisplay": "Frog Bayou WMA"
@@ -769,8 +769,8 @@
       "unit": "Youth Unit (Draw) 18",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "30% and actively pumping when water is available",
-      "percent": 30,
+      "statusText": "40% and actively pumping when water is available",
+      "percent": 40,
       "waterSource": "Surface Water",
       "plannedOperation": "10/05/2026",
       "wmaDisplay": "Frog Bayou WMA"
@@ -2522,7 +2522,7 @@
       "wma": "Frog Bayou WMA",
       "wmaKey": "frog bayou",
       "units": 21,
-      "avgPercent": 56,
+      "avgPercent": 58,
       "maxPercent": 100
     },
     {
