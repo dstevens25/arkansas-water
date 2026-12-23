@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-23T11:58:35.847Z",
+  "fetched": "2026-12-23T21:03:11.489Z",
   "source": "https://www.agfc.com/hunting/waterfowl/",
   "units": [
     {
@@ -1826,8 +1826,8 @@
       "type": "moist-soil",
       "section": "Moist-soil Units / Waterfowl Rest Areas (Closed to Hunting)",
       "huntingOpen": false,
-      "statusText": "80% and Actively pumping",
-      "percent": 80,
+      "statusText": "90% flooded",
+      "percent": 90,
       "waterSource": "Surface Water",
       "plannedOperation": "10/14/2026",
       "comments": "Relift can only be operated when Cache River at Cotton Plant is above 7.5'",
@@ -1840,8 +1840,8 @@
       "type": "moist-soil",
       "section": "Moist-soil Units / Waterfowl Rest Areas (Closed to Hunting)",
       "huntingOpen": false,
-      "statusText": "80% and Actively pumping",
-      "percent": 80,
+      "statusText": "95% flooded",
+      "percent": 95,
       "waterSource": "Surface Water",
       "plannedOperation": "10/14/2026",
       "comments": "Relift can only be operated when Cache River at Cotton Plant is above 7.5'",
@@ -2460,6 +2460,13 @@
       "maxPercent": 95
     },
     {
+      "wma": "Rex Hancock Black Swamp WMA",
+      "wmaKey": "black swamp",
+      "units": 6,
+      "avgPercent": 78,
+      "maxPercent": 95
+    },
+    {
       "wma": "Galla Creek WMA",
       "wmaKey": "galla creek",
       "units": 1,
@@ -2472,13 +2479,6 @@
       "units": 24,
       "avgPercent": 75,
       "maxPercent": 100
-    },
-    {
-      "wma": "Rex Hancock Black Swamp WMA",
-      "wmaKey": "black swamp",
-      "units": 6,
-      "avgPercent": 74,
-      "maxPercent": 95
     },
     {
       "wma": "Ed Gordon Point Remove WMA",
