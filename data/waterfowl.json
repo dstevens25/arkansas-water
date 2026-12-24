@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-23T21:03:11.489Z",
+  "fetched": "2026-12-24T01:16:00.371Z",
   "source": "https://www.agfc.com/hunting/waterfowl/",
   "units": [
     {
@@ -805,8 +805,8 @@
       "unit": "Galla Creek WMA",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "75% flooded",
-      "percent": 75,
+      "statusText": "95% flooded",
+      "percent": 95,
       "waterSource": "Rainfall",
       "plannedOperation": "11/09/2026",
       "comments": "Flooded in 3 stages also acts as a GTR",
@@ -2254,8 +2254,8 @@
       "wmaKey": "bayou deview",
       "unit": "South Oliver GTR",
       "type": "gtr",
-      "statusText": "10% flooded and rising.  Most of the water is located within the natural slough and north end area.  Boards were added Dec. 1. The WMA is rainfall dependent.",
-      "percent": 10,
+      "statusText": "30% flooded and rising.  Most of the water is located within the natural slough and north end area.  Boards were added Dec. 1. The WMA is rainfall dependent.",
+      "percent": 30,
       "plannedOperation": "Dec. 1",
       "gaugeLink": "Gauge Link",
       "wmaDisplay": "Earl Buss Bayou DeView WMA"
@@ -2432,6 +2432,13 @@
       "maxPercent": 100
     },
     {
+      "wma": "Galla Creek WMA",
+      "wmaKey": "galla creek",
+      "units": 1,
+      "avgPercent": 95,
+      "maxPercent": 95
+    },
+    {
       "wma": "Freddie Black Choctaw Island WMA",
       "wmaKey": "choctaw island",
       "units": 7,
@@ -2465,13 +2472,6 @@
       "units": 6,
       "avgPercent": 78,
       "maxPercent": 95
-    },
-    {
-      "wma": "Galla Creek WMA",
-      "wmaKey": "galla creek",
-      "units": 1,
-      "avgPercent": 75,
-      "maxPercent": 75
     },
     {
       "wma": "George H. Dunklin Jr. Bayou Meto WMA",
@@ -2544,6 +2544,13 @@
       "maxPercent": 100
     },
     {
+      "wma": "Earl Buss Bayou DeView WMA",
+      "wmaKey": "bayou deview",
+      "units": 2,
+      "avgPercent": 20,
+      "maxPercent": 30
+    },
+    {
       "wma": "Dr. Lester Sitzes, III Bois D' Arc WMA",
       "wmaKey": "dr. lester sitzes, iii bois d' arc",
       "units": 2,
@@ -2554,13 +2561,6 @@
       "wma": "Sulphur River WMA",
       "wmaKey": "sulphur river",
       "units": 1,
-      "avgPercent": 10,
-      "maxPercent": 10
-    },
-    {
-      "wma": "Earl Buss Bayou DeView WMA",
-      "wmaKey": "bayou deview",
-      "units": 2,
       "avgPercent": 10,
       "maxPercent": 10
     },
