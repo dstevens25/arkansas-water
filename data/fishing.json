@@ -1,12 +1,12 @@
 {
   "source": "https://www.agfc.com/news/arkansas-wildlife-weekly-fishing-report-322/",
-  "fetched": "2026-12-24T22:31:10.606Z",
+  "fetched": "2026-12-25T11:55:26.367Z",
   "waters": [
     {
       "region": "Central Arkansas",
       "water": "Little Red River",
       "updated": "2026-12-18",
-      "daysOld": 6,
+      "daysOld": 7,
       "stale": false,
       "referenceOnly": false,
       "species": [
@@ -29,7 +29,7 @@
       "region": "Central Arkansas",
       "water": "Harris Brake Lake",
       "updated": "2026-12-18",
-      "daysOld": 6,
+      "daysOld": 7,
       "stale": false,
       "referenceOnly": false,
       "species": [
@@ -43,7 +43,7 @@
       "region": "Central Arkansas",
       "water": "Brewer Lake",
       "updated": "2026-12-18",
-      "daysOld": 6,
+      "daysOld": 7,
       "stale": false,
       "referenceOnly": false,
       "species": [
@@ -56,7 +56,7 @@
       "region": "Central Arkansas",
       "water": "Lake Maumelle",
       "updated": "2026-12-18",
-      "daysOld": 6,
+      "daysOld": 7,
       "stale": false,
       "referenceOnly": false,
       "species": [],
@@ -76,7 +76,7 @@
       "region": "Central Arkansas",
       "water": "Little Maumelle River",
       "updated": "2026-12-18",
-      "daysOld": 6,
+      "daysOld": 7,
       "stale": false,
       "referenceOnly": false,
       "species": [
@@ -123,7 +123,7 @@
       "region": "North Arkansas",
       "water": "Cotter Area",
       "updated": "2026-12-18",
-      "daysOld": 6,
+      "daysOld": 7,
       "stale": false,
       "referenceOnly": false,
       "species": [
@@ -137,7 +137,7 @@
       "region": "North Arkansas",
       "water": "Calico Rock Area",
       "updated": "2026-12-18",
-      "daysOld": 6,
+      "daysOld": 7,
       "stale": false,
       "referenceOnly": false,
       "species": [
@@ -150,7 +150,7 @@
       "region": "North Arkansas",
       "water": "Bull Shoals Lake",
       "updated": "2026-12-18",
-      "daysOld": 6,
+      "daysOld": 7,
       "stale": false,
       "referenceOnly": false,
       "species": [
@@ -189,7 +189,7 @@
       "region": "Northwest Arkansas",
       "water": "Beaver Lake",
       "updated": "2026-12-18",
-      "daysOld": 6,
+      "daysOld": 7,
       "stale": false,
       "referenceOnly": false,
       "species": [
@@ -205,7 +205,7 @@
       "region": "Northwest Arkansas",
       "water": "Beaver Tailwater",
       "updated": "2026-12-18",
-      "daysOld": 6,
+      "daysOld": 7,
       "stale": false,
       "referenceOnly": false,
       "species": [
@@ -218,7 +218,7 @@
       "region": "Northeast Arkansas",
       "water": "Lake Charles",
       "updated": "2026-12-18",
-      "daysOld": 6,
+      "daysOld": 7,
       "stale": false,
       "referenceOnly": false,
       "species": [
@@ -232,7 +232,7 @@
       "region": "Northeast Arkansas",
       "water": "Lake Poinsett",
       "updated": "2026-12-18",
-      "daysOld": 6,
+      "daysOld": 7,
       "stale": false,
       "referenceOnly": false,
       "species": [
@@ -246,7 +246,7 @@
       "region": "Northeast Arkansas",
       "water": "Spring River",
       "updated": "2026-12-04",
-      "daysOld": 20,
+      "daysOld": 21,
       "stale": true,
       "referenceOnly": false,
       "species": [
@@ -278,7 +278,7 @@
       "region": "Southeast Arkansas",
       "water": "Cane Creek Lake",
       "updated": "2026-12-18",
-      "daysOld": 6,
+      "daysOld": 7,
       "stale": false,
       "referenceOnly": false,
       "species": [
@@ -293,7 +293,7 @@
       "region": "Southeast Arkansas",
       "water": "Lake Monticello",
       "updated": "2026-12-18",
-      "daysOld": 6,
+      "daysOld": 7,
       "stale": false,
       "referenceOnly": false,
       "species": [
@@ -306,7 +306,7 @@
       "region": "Southeast Arkansas",
       "water": "Lake Chicot",
       "updated": "2026-12-18",
-      "daysOld": 6,
+      "daysOld": 7,
       "stale": false,
       "referenceOnly": false,
       "species": [
@@ -321,7 +321,7 @@
       "region": "Southeast Arkansas",
       "water": "White River/Arkansas River (Pool 2)/Trusten Holder WMA",
       "updated": "2026-12-18",
-      "daysOld": 6,
+      "daysOld": 7,
       "stale": false,
       "referenceOnly": false,
       "species": [
@@ -335,7 +335,7 @@
       "region": "Southwest Arkansas",
       "water": "Millwood Lake",
       "updated": "2026-12-18",
-      "daysOld": 6,
+      "daysOld": 7,
       "stale": false,
       "referenceOnly": false,
       "species": [
@@ -402,7 +402,7 @@
       "region": "South-Central Arkansas",
       "water": "White Oak Lake Area",
       "updated": "2026-12-28",
-      "daysOld": -4,
+      "daysOld": -3,
       "stale": false,
       "referenceOnly": false,
       "species": [
@@ -415,7 +415,7 @@
       "region": "West-Central Arkansas",
       "water": "Lake Atkins",
       "updated": "2026-12-18",
-      "daysOld": 6,
+      "daysOld": 7,
       "stale": false,
       "referenceOnly": false,
       "species": [],
@@ -425,7 +425,7 @@
       "region": "West-Central Arkansas",
       "water": "Lake Catherine Tailwater (Below Carpenter Dam)",
       "updated": "2026-12-18",
-      "daysOld": 6,
+      "daysOld": 7,
       "stale": false,
       "referenceOnly": false,
       "species": [
@@ -449,7 +449,7 @@
       "region": "West-Central Arkansas",
       "water": "Lake Hamilton",
       "updated": "2025-12-18",
-      "daysOld": 371,
+      "daysOld": 372,
       "stale": true,
       "referenceOnly": false,
       "species": [
@@ -472,7 +472,7 @@
       "region": "West-Central Arkansas",
       "water": "Lake Ouachita",
       "updated": "2026-12-18",
-      "daysOld": 6,
+      "daysOld": 7,
       "stale": false,
       "referenceOnly": false,
       "species": [
