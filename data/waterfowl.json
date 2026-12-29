@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-29T13:17:22.959Z",
+  "fetched": "2026-12-29T21:59:51.785Z",
   "source": "https://www.agfc.com/hunting/waterfowl/",
   "units": [
     {
@@ -8,7 +8,7 @@
       "unit": "North of Bridge",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "GTR flooding to begin 11/12/26. 100% flooded",
+      "statusText": "100% flooded",
       "percent": 100,
       "waterSource": "GTR",
       "plannedOperation": "TBD",
@@ -2190,8 +2190,8 @@
       "wmaKey": "black river",
       "unit": "Section 24 GTR",
       "type": "gtr",
-      "statusText": "50% Flooded. Water control structures closed.",
-      "percent": 50,
+      "statusText": "100% Flooded. Water control structures closed.",
+      "percent": 100,
       "plannedOperation": "Week of Nov. 9th",
       "gaugeLink": "Gauge Link",
       "wmaDisplay": "Dave Donaldson Black River WMA"
@@ -2223,8 +2223,8 @@
       "wmaKey": "black river",
       "unit": "Winchester GTR",
       "type": "gtr",
-      "statusText": "80% Flooded. Water control structures closed.",
-      "percent": 80,
+      "statusText": "85% Flooded. Water control structures closed.",
+      "percent": 85,
       "plannedOperation": "Week of Nov. 9th",
       "gaugeLink": "Gauge Link",
       "wmaDisplay": "Dave Donaldson Black River WMA"
@@ -2254,8 +2254,8 @@
       "wmaKey": "bayou deview",
       "unit": "South Oliver GTR",
       "type": "gtr",
-      "statusText": "30% flooded and rising.  Most of the water is located within the natural slough and north end area.  Boards were added Dec. 1. The WMA is rainfall dependent.",
-      "percent": 30,
+      "statusText": "40% flooded and rising.  Most of the water is located within the natural slough and north end area.  Boards were added Dec. 1. The WMA is rainfall dependent.",
+      "percent": 40,
       "plannedOperation": "Dec. 1",
       "gaugeLink": "Gauge Link",
       "wmaDisplay": "Earl Buss Bayou DeView WMA"
@@ -2389,8 +2389,8 @@
       "wmaKey": "shirey bay",
       "unit": "Adams Brake GTR",
       "type": "gtr",
-      "statusText": "Water from Lake Charles provides water supply for all three of these GTRs. Currently Lake Charles water level is 4 ft below normal. It is unlikely that any water will be available for release for the 2026-2027 season. Structures are closed to catch rainfall/runoff. Rainey Brake GTR is currently 20%  flooded. Adam's Brake and Eagle Pond GTR's have minimal water in the drainages.",
-      "percent": 20,
+      "statusText": "Water from Lake Charles provides water supply for all three of these GTRs. Currently Lake Charles water level is 4 ft below normal. It is unlikely that any water will be available for release for the 2026-2027 season. Structures are closed to catch rainfall/runoff. Rainey Brake GTR is currently 30%  flooded. Adam's Brake and Eagle Pond GTR's have minimal water in the drainages.",
+      "percent": 30,
       "plannedOperation": "Week of Nov. 9th",
       "gaugeLink": "Gauge Link",
       "wmaDisplay": "Shirey Bay Rainey Brake WMA"
@@ -2439,17 +2439,17 @@
       "maxPercent": 95
     },
     {
+      "wma": "Dave Donaldson Black River WMA",
+      "wmaKey": "black river",
+      "units": 15,
+      "avgPercent": 94,
+      "maxPercent": 100
+    },
+    {
       "wma": "Freddie Black Choctaw Island WMA",
       "wmaKey": "choctaw island",
       "units": 7,
       "avgPercent": 91,
-      "maxPercent": 100
-    },
-    {
-      "wma": "Dave Donaldson Black River WMA",
-      "wmaKey": "black river",
-      "units": 15,
-      "avgPercent": 90,
       "maxPercent": 100
     },
     {
@@ -2512,7 +2512,7 @@
       "wma": "Shirey Bay Rainey Brake WMA",
       "wmaKey": "shirey bay",
       "units": 7,
-      "avgPercent": 59,
+      "avgPercent": 60,
       "maxPercent": 100
     },
     {
@@ -2547,8 +2547,8 @@
       "wma": "Earl Buss Bayou DeView WMA",
       "wmaKey": "bayou deview",
       "units": 2,
-      "avgPercent": 20,
-      "maxPercent": 30
+      "avgPercent": 25,
+      "maxPercent": 40
     },
     {
       "wma": "Dr. Lester Sitzes, III Bois D' Arc WMA",
