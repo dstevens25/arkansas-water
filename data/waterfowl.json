@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-28T13:53:42.465Z",
+  "fetched": "2026-12-29T00:25:36.660Z",
   "source": "https://www.agfc.com/hunting/waterfowl/",
   "units": [
     {
@@ -601,8 +601,8 @@
       "unit": "1",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "90% flooded",
-      "percent": 90,
+      "statusText": "100% flooded",
+      "percent": 100,
       "waterSource": "Surface Water",
       "plannedOperation": "10/05/2026",
       "wmaDisplay": "Frog Bayou WMA"
@@ -613,8 +613,8 @@
       "unit": "2",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "90% flooded",
-      "percent": 90,
+      "statusText": "100% flooded",
+      "percent": 100,
       "waterSource": "Surface Water",
       "plannedOperation": "10/05/2026",
       "wmaDisplay": "Frog Bayou WMA"
@@ -625,8 +625,8 @@
       "unit": "3",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "90% flooded",
-      "percent": 90,
+      "statusText": "100% flooded",
+      "percent": 100,
       "waterSource": "Surface Water",
       "plannedOperation": "10/05/2026",
       "wmaDisplay": "Frog Bayou WMA"
@@ -637,8 +637,8 @@
       "unit": "4",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "90% flooded",
-      "percent": 90,
+      "statusText": "100% flooded",
+      "percent": 100,
       "waterSource": "Surface Water",
       "plannedOperation": "10/05/2026",
       "wmaDisplay": "Frog Bayou WMA"
@@ -673,8 +673,8 @@
       "unit": "7 (Draw)",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "90% flooded",
-      "percent": 90,
+      "statusText": "100% flooded",
+      "percent": 100,
       "waterSource": "Surface Water",
       "plannedOperation": "10/05/2026",
       "wmaDisplay": "Frog Bayou WMA"
@@ -721,8 +721,8 @@
       "unit": "12",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "60% and actively pumping",
-      "percent": 60,
+      "statusText": "40% flooded",
+      "percent": 40,
       "waterSource": "Surface Water",
       "plannedOperation": "10/05/2026",
       "wmaDisplay": "Frog Bayou WMA"
@@ -733,7 +733,7 @@
       "unit": "13",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "30% flooded",
+      "statusText": "30% flooded and actively pumping",
       "percent": 30,
       "waterSource": "Surface Water",
       "plannedOperation": "10/05/2026",
@@ -2505,7 +2505,7 @@
       "wma": "Frog Bayou WMA",
       "wmaKey": "frog bayou",
       "units": 21,
-      "avgPercent": 59,
+      "avgPercent": 60,
       "maxPercent": 100
     },
     {
