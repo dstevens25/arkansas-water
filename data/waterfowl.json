@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-29T00:25:36.660Z",
+  "fetched": "2026-12-29T13:17:22.959Z",
   "source": "https://www.agfc.com/hunting/waterfowl/",
   "units": [
     {
@@ -2138,8 +2138,8 @@
       "wmaKey": "cut‐off creek",
       "unit": "Cut‐Off Creek GTR",
       "type": "gtr",
-      "statusText": "0% flooded. Water control closed Dec. 1, sloughs are full",
-      "percent": 0,
+      "statusText": "5% flooded. Water control closed Dec. 1, sloughs are full",
+      "percent": 5,
       "plannedOperation": "Dec. 1 (established date since 2017 on three southernmost WMAs due to later dormancy)",
       "wmaDisplay": "Cut‐Off Creek WMA"
     },
@@ -2572,16 +2572,16 @@
       "maxPercent": 5
     },
     {
-      "wma": "Ozan WMA",
-      "wmaKey": "ozan",
-      "units": 5,
-      "avgPercent": 0,
-      "maxPercent": 0
-    },
-    {
       "wma": "Cut‐Off Creek WMA",
       "wmaKey": "cut‐off creek",
       "units": 1,
+      "avgPercent": 5,
+      "maxPercent": 5
+    },
+    {
+      "wma": "Ozan WMA",
+      "wmaKey": "ozan",
+      "units": 5,
       "avgPercent": 0,
       "maxPercent": 0
     },
