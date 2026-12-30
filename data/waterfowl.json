@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-30T12:31:51.768Z",
+  "fetched": "2026-12-30T21:47:17.007Z",
   "source": "https://www.agfc.com/hunting/waterfowl/",
   "units": [
     {
@@ -94,7 +94,7 @@
       "unit": "4",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "80% flooded",
+      "statusText": "80% flooded. Actively pumping.",
       "percent": 80,
       "waterSource": "Surface Water",
       "plannedOperation": "10/05/2026",
@@ -106,8 +106,8 @@
       "unit": "5",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "60% flooded. Actively pumping.",
-      "percent": 60,
+      "statusText": "90% flooded.",
+      "percent": 90,
       "waterSource": "Surface Water",
       "plannedOperation": "10/05/2026",
       "wmaDisplay": "Cypress Bayou WMA"
@@ -1228,8 +1228,8 @@
       "unit": "H",
       "type": "moist-soil",
       "section": "Moist-soil Units (Open to Hunting)",
-      "statusText": "20% flooded",
-      "percent": 20,
+      "statusText": "30% flooded",
+      "percent": 30,
       "waterSource": "Rainfall",
       "plannedOperation": "10/01/2026",
       "wmaDisplay": "Steve N. Wilson Raft Creek Bottoms WMA"
@@ -2526,8 +2526,8 @@
       "wma": "Cypress Bayou WMA",
       "wmaKey": "cypress bayou",
       "units": 12,
-      "avgPercent": 44,
-      "maxPercent": 85
+      "avgPercent": 46,
+      "maxPercent": 90
     },
     {
       "wma": "Petit Jean River WMA",

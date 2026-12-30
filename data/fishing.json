@@ -1,6 +1,6 @@
 {
   "source": "https://www.agfc.com/news/arkansas-wildlife-weekly-fishing-report-322/",
-  "fetched": "2026-12-30T12:31:51.607Z",
+  "fetched": "2026-12-30T21:47:16.694Z",
   "waters": [
     {
       "region": "Central Arkansas",
@@ -507,16 +507,6 @@
       "referenceOnly": true,
       "species": [],
       "summary": "For the Army Corps of Engineers’ real-time gauge level and flow from Clarendon, visit the Corps’ Little Rock office website. Note: msl is mean sea level; cfs is cubic feet per second."
-    },
-    {
-      "region": "East Arkansas",
-      "water": "Racey Named AGFC Interim Director",
-      "updated": null,
-      "daysOld": null,
-      "stale": false,
-      "referenceOnly": false,
-      "species": [],
-      "summary": "Dec. 28, 2026 Bring Christmas Tree Cheer to Fish Habitat with AGFC’s Habitat For the Holidays Dec. 23, 2026"
     }
   ],
   "kind": "fishing"
